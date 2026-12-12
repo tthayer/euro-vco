@@ -1,0 +1,202 @@
+{
+  "panel": {
+    "width_mm": 50.5,
+    "height_mm": 128.5,
+    "thickness_mm": 2.0,
+    "format": "3U 10HP"
+  },
+  "coordinate_origin": "x = mm from panel left edge, y = mm from panel top edge, front face view",
+  "holes": [
+    {
+      "name": "mount_top_left",
+      "x_mm": 7.62,
+      "y_mm_from_top": 3.0,
+      "diameter_mm": 3.2,
+      "kind": "mounting_slot",
+      "slot_length_mm": 7.45,
+      "slot_width_mm": 3.2,
+      "slot_axis": "x"
+    },
+    {
+      "name": "mount_top_right",
+      "x_mm": 42.88,
+      "y_mm_from_top": 3.0,
+      "diameter_mm": 3.2,
+      "kind": "mounting_slot",
+      "slot_length_mm": 7.45,
+      "slot_width_mm": 3.2,
+      "slot_axis": "x"
+    },
+    {
+      "name": "mount_bottom_left",
+      "x_mm": 7.62,
+      "y_mm_from_top": 125.5,
+      "diameter_mm": 3.2,
+      "kind": "mounting_slot",
+      "slot_length_mm": 7.45,
+      "slot_width_mm": 3.2,
+      "slot_axis": "x"
+    },
+    {
+      "name": "mount_bottom_right",
+      "x_mm": 42.88,
+      "y_mm_from_top": 125.5,
+      "diameter_mm": 3.2,
+      "kind": "mounting_slot",
+      "slot_length_mm": 7.45,
+      "slot_width_mm": 3.2,
+      "slot_axis": "x"
+    },
+    {
+      "name": "TUNE",
+      "x_mm": 25.25,
+      "y_mm_from_top": 24.0,
+      "diameter_mm": 7.2,
+      "kind": "pot"
+    },
+    {
+      "name": "FINE",
+      "x_mm": 25.25,
+      "y_mm_from_top": 46.0,
+      "diameter_mm": 7.2,
+      "kind": "pot"
+    },
+    {
+      "name": "OCTAVE",
+      "x_mm": 25.25,
+      "y_mm_from_top": 64.0,
+      "diameter_mm": 6.6,
+      "kind": "switch"
+    },
+    {
+      "name": "PWM",
+      "x_mm": 13.0,
+      "y_mm_from_top": 82.0,
+      "diameter_mm": 7.2,
+      "kind": "pot"
+    },
+    {
+      "name": "FM_ATT",
+      "x_mm": 37.5,
+      "y_mm_from_top": 82.0,
+      "diameter_mm": 7.2,
+      "kind": "pot"
+    },
+    {
+      "name": "V_OCT_in",
+      "x_mm": 13.0,
+      "y_mm_from_top": 105.0,
+      "diameter_mm": 6.2,
+      "kind": "jack"
+    },
+    {
+      "name": "FM_in",
+      "x_mm": 25.25,
+      "y_mm_from_top": 105.0,
+      "diameter_mm": 6.2,
+      "kind": "jack"
+    },
+    {
+      "name": "SYNC_in",
+      "x_mm": 37.5,
+      "y_mm_from_top": 105.0,
+      "diameter_mm": 6.2,
+      "kind": "jack"
+    },
+    {
+      "name": "SAW_out",
+      "x_mm": 13.0,
+      "y_mm_from_top": 119.0,
+      "diameter_mm": 6.2,
+      "kind": "jack"
+    },
+    {
+      "name": "TRI_out",
+      "x_mm": 25.25,
+      "y_mm_from_top": 119.0,
+      "diameter_mm": 6.2,
+      "kind": "jack"
+    },
+    {
+      "name": "PULSE_out",
+      "x_mm": 37.5,
+      "y_mm_from_top": 119.0,
+      "diameter_mm": 6.2,
+      "kind": "jack"
+    }
+  ],
+  "labels": [
+    {
+      "text": "VCO",
+      "x_centre_mm": 25.25,
+      "y_centre_mm_from_top": 7.0,
+      "cap_height_mm": 3.0
+    },
+    {
+      "text": "TUNE",
+      "x_centre_mm": 25.25,
+      "y_centre_mm_from_top": 36.0,
+      "cap_height_mm": 2.4
+    },
+    {
+      "text": "FINE",
+      "x_centre_mm": 25.25,
+      "y_centre_mm_from_top": 56.0,
+      "cap_height_mm": 2.4
+    },
+    {
+      "text": "OCTAVE",
+      "x_centre_mm": 25.25,
+      "y_centre_mm_from_top": 71.5,
+      "cap_height_mm": 2.4
+    },
+    {
+      "text": "PWM",
+      "x_centre_mm": 13.0,
+      "y_centre_mm_from_top": 91.5,
+      "cap_height_mm": 2.2
+    },
+    {
+      "text": "FM ATT",
+      "x_centre_mm": 37.5,
+      "y_centre_mm_from_top": 91.5,
+      "cap_height_mm": 2.2
+    },
+    {
+      "text": "V/OCT",
+      "x_centre_mm": 13.0,
+      "y_centre_mm_from_top": 99.0,
+      "cap_height_mm": 2.2
+    },
+    {
+      "text": "FM",
+      "x_centre_mm": 25.25,
+      "y_centre_mm_from_top": 99.0,
+      "cap_height_mm": 2.2
+    },
+    {
+      "text": "SYNC",
+      "x_centre_mm": 37.5,
+      "y_centre_mm_from_top": 99.0,
+      "cap_height_mm": 2.2
+    },
+    {
+      "text": "SAW",
+      "x_centre_mm": 13.0,
+      "y_centre_mm_from_top": 112.8,
+      "cap_height_mm": 2.2
+    },
+    {
+      "text": "TRI",
+      "x_centre_mm": 25.25,
+      "y_centre_mm_from_top": 112.8,
+      "cap_height_mm": 2.2
+    },
+    {
+      "text": "PULSE",
+      "x_centre_mm": 37.5,
+      "y_centre_mm_from_top": 112.8,
+      "cap_height_mm": 2.2
+    }
+  ]
+}

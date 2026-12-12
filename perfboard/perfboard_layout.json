@@ -1,0 +1,4970 @@
+{
+ "board": {
+  "cols": 15,
+  "rows": 41,
+  "pitch_mm": 2.54,
+  "hole_span_mm": [
+   35.56,
+   101.6
+  ],
+  "cut_size_mm_approx": [
+   38,
+   105
+  ],
+  "type": "plain perfboard, isolated holes (no traces)"
+ },
+ "orientation": "cols left->right, rows top->bottom, component side up. Underside is mirrored in X.",
+ "notes": [
+  "* = matched pair Q1/Q2 and tempco R6 - see README \u00a79",
+  "Links span<=2 holes may be solder bridges instead of wire",
+  "GND links form the ground bus - run them as one continuous wire where practical",
+  "Panel wires land on the pads listed in panel_wires"
+ ],
+ "components": [
+  {
+   "ref": "D5",
+   "kind": "D",
+   "value": "1N5817",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 8,
+     "row": 2,
+     "net": "+12H"
+    },
+    {
+     "pad": "k",
+     "col": 10,
+     "row": 2,
+     "net": "+12P"
+    }
+   ]
+  },
+  {
+   "ref": "D6",
+   "kind": "D",
+   "value": "1N5817",
+   "pads": [
+    {
+     "pad": "k",
+     "col": 8,
+     "row": 3,
+     "net": "-12H"
+    },
+    {
+     "pad": "a",
+     "col": 10,
+     "row": 3,
+     "net": "-12P"
+    }
+   ]
+  },
+  {
+   "ref": "C5",
+   "kind": "CE",
+   "value": "10uF",
+   "pads": [
+    {
+     "pad": "+",
+     "col": 12,
+     "row": 2,
+     "net": "+12P"
+    },
+    {
+     "pad": "-",
+     "col": 14,
+     "row": 2,
+     "net": "GND"
+    }
+   ]
+  },
+  {
+   "ref": "C6",
+   "kind": "CE",
+   "value": "10uF",
+   "pads": [
+    {
+     "pad": "-",
+     "col": 12,
+     "row": 4,
+     "net": "-12P"
+    },
+    {
+     "pad": "+",
+     "col": 14,
+     "row": 4,
+     "net": "GND"
+    }
+   ]
+  },
+  {
+   "ref": "C7",
+   "kind": "C",
+   "value": "100nF",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 8,
+     "row": 5,
+     "net": "+12P"
+    },
+    {
+     "pad": "b",
+     "col": 10,
+     "row": 5,
+     "net": "GND"
+    }
+   ]
+  },
+  {
+   "ref": "C8",
+   "kind": "C",
+   "value": "100nF",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 8,
+     "row": 6,
+     "net": "-12P"
+    },
+    {
+     "pad": "b",
+     "col": 10,
+     "row": 6,
+     "net": "GND"
+    }
+   ]
+  },
+  {
+   "ref": "U4",
+   "kind": "REG",
+   "value": "78L05",
+   "pads": [
+    {
+     "pad": "IN",
+     "col": 11,
+     "row": 5,
+     "net": "+12P"
+    },
+    {
+     "pad": "GND",
+     "col": 12,
+     "row": 5,
+     "net": "GND"
+    },
+    {
+     "pad": "OUT",
+     "col": 13,
+     "row": 5,
+     "net": "+5"
+    }
+   ]
+  },
+  {
+   "ref": "U5",
+   "kind": "REG",
+   "value": "79L05",
+   "pads": [
+    {
+     "pad": "GND",
+     "col": 11,
+     "row": 7,
+     "net": "GND"
+    },
+    {
+     "pad": "IN",
+     "col": 12,
+     "row": 7,
+     "net": "-12P"
+    },
+    {
+     "pad": "OUT",
+     "col": 13,
+     "row": 7,
+     "net": "-5"
+    }
+   ]
+  },
+  {
+   "ref": "C12",
+   "kind": "CE",
+   "value": "10uF",
+   "pads": [
+    {
+     "pad": "+",
+     "col": 8,
+     "row": 7,
+     "net": "+12P"
+    },
+    {
+     "pad": "-",
+     "col": 9,
+     "row": 7,
+     "net": "GND"
+    }
+   ]
+  },
+  {
+   "ref": "C13",
+   "kind": "C",
+   "value": "100nF",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 8,
+     "row": 8,
+     "net": "+12P"
+    },
+    {
+     "pad": "b",
+     "col": 9,
+     "row": 8,
+     "net": "GND"
+    }
+   ]
+  },
+  {
+   "ref": "C14",
+   "kind": "CE",
+   "value": "10uF",
+   "pads": [
+    {
+     "pad": "-",
+     "col": 11,
+     "row": 9,
+     "net": "GND"
+    },
+    {
+     "pad": "+",
+     "col": 13,
+     "row": 9,
+     "net": "+5"
+    }
+   ]
+  },
+  {
+   "ref": "C15",
+   "kind": "C",
+   "value": "100nF",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 15,
+     "row": 7,
+     "net": "+5"
+    },
+    {
+     "pad": "b",
+     "col": 15,
+     "row": 8,
+     "net": "GND"
+    }
+   ]
+  },
+  {
+   "ref": "C16",
+   "kind": "CE",
+   "value": "10uF",
+   "pads": [
+    {
+     "pad": "+",
+     "col": 8,
+     "row": 9,
+     "net": "GND"
+    },
+    {
+     "pad": "-",
+     "col": 10,
+     "row": 9,
+     "net": "-12P"
+    }
+   ]
+  },
+  {
+   "ref": "C17",
+   "kind": "C",
+   "value": "100nF",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 8,
+     "row": 10,
+     "net": "-12P"
+    },
+    {
+     "pad": "b",
+     "col": 9,
+     "row": 10,
+     "net": "GND"
+    }
+   ]
+  },
+  {
+   "ref": "C18",
+   "kind": "CE",
+   "value": "10uF",
+   "pads": [
+    {
+     "pad": "+",
+     "col": 12,
+     "row": 10,
+     "net": "GND"
+    },
+    {
+     "pad": "-",
+     "col": 13,
+     "row": 10,
+     "net": "-5"
+    }
+   ]
+  },
+  {
+   "ref": "C19",
+   "kind": "C",
+   "value": "100nF",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 15,
+     "row": 9,
+     "net": "-5"
+    },
+    {
+     "pad": "b",
+     "col": 15,
+     "row": 10,
+     "net": "GND"
+    }
+   ]
+  },
+  {
+   "ref": "Q1",
+   "kind": "Q",
+   "value": "2N3904*",
+   "pads": [
+    {
+     "pad": "E",
+     "col": 9,
+     "row": 11,
+     "net": "EMIT"
+    },
+    {
+     "pad": "B",
+     "col": 10,
+     "row": 11,
+     "net": "BB"
+    },
+    {
+     "pad": "C",
+     "col": 11,
+     "row": 11,
+     "net": "INTN"
+    }
+   ]
+  },
+  {
+   "ref": "RT1",
+   "kind": "RT",
+   "value": "2k multi",
+   "pads": [
+    {
+     "pad": "t1",
+     "col": 13,
+     "row": 11,
+     "net": "vc_sum"
+    },
+    {
+     "pad": "t3",
+     "col": 15,
+     "row": 11,
+     "net": "GND"
+    },
+    {
+     "pad": "w",
+     "col": 14,
+     "row": 12,
+     "net": "BB"
+    }
+   ]
+  },
+  {
+   "ref": "R7",
+   "kind": "R",
+   "value": "1M",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 8,
+     "row": 12,
+     "net": "+12P"
+    },
+    {
+     "pad": "b",
+     "col": 10,
+     "row": 12,
+     "net": "INTN"
+    }
+   ]
+  },
+  {
+   "ref": "R12",
+   "kind": "R",
+   "value": "1M",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 13,
+     "row": 12,
+     "net": "dc_saw"
+    },
+    {
+     "pad": "b",
+     "col": 15,
+     "row": 12,
+     "net": "COMPIN"
+    }
+   ]
+  },
+  {
+   "ref": "Q2",
+   "kind": "Q",
+   "value": "2N3904*",
+   "pads": [
+    {
+     "pad": "E",
+     "col": 9,
+     "row": 13,
+     "net": "EMIT"
+    },
+    {
+     "pad": "B",
+     "col": 10,
+     "row": 13,
+     "net": "GND"
+    },
+    {
+     "pad": "C",
+     "col": 11,
+     "row": 13,
+     "net": "SAWC"
+    }
+   ]
+  },
+  {
+   "ref": "R13",
+   "kind": "R",
+   "value": "1M",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 13,
+     "row": 13,
+     "net": "EMIT"
+    },
+    {
+     "pad": "b",
+     "col": 15,
+     "row": 13,
+     "net": "FMATT_WIPER"
+    }
+   ]
+  },
+  {
+   "ref": "C2",
+   "kind": "CF",
+   "value": "2n2 film",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 9,
+     "row": 14,
+     "net": "SAWC"
+    },
+    {
+     "pad": "b",
+     "col": 11,
+     "row": 14,
+     "net": "+12P"
+    }
+   ]
+  },
+  {
+   "ref": "R9",
+   "kind": "R",
+   "value": "10k",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 1,
+     "row": 14,
+     "net": "+12P"
+    },
+    {
+     "pad": "b",
+     "col": 2,
+     "row": 14,
+     "net": "THR"
+    }
+   ]
+  },
+  {
+   "ref": "R6",
+   "kind": "R",
+   "value": "2k tempco*",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 12,
+     "row": 15,
+     "net": "SUM"
+    },
+    {
+     "pad": "b",
+     "col": 14,
+     "row": 15,
+     "net": "vc_sum"
+    }
+   ]
+  },
+  {
+   "ref": "C1",
+   "kind": "CF",
+   "value": "1nF",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 8,
+     "row": 15,
+     "net": "INTN"
+    },
+    {
+     "pad": "b",
+     "col": 10,
+     "row": 15,
+     "net": "INT_OUT"
+    }
+   ]
+  },
+  {
+   "ref": "R14",
+   "kind": "R",
+   "value": "4k7",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 8,
+     "row": 16,
+     "net": "SYNC_TIP"
+    },
+    {
+     "pad": "b",
+     "col": 10,
+     "row": 16,
+     "net": "MID_SYNC"
+    }
+   ]
+  },
+  {
+   "ref": "R10",
+   "kind": "R",
+   "value": "10k",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 1,
+     "row": 16,
+     "net": "THR"
+    },
+    {
+     "pad": "b",
+     "col": 2,
+     "row": 16,
+     "net": "GND"
+    }
+   ]
+  },
+  {
+   "ref": "R8",
+   "kind": "R",
+   "value": "10k",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 8,
+     "row": 17,
+     "net": "EMIT"
+    },
+    {
+     "pad": "b",
+     "col": 10,
+     "row": 17,
+     "net": "INT_OUT"
+    }
+   ]
+  },
+  {
+   "ref": "R11",
+   "kind": "R",
+   "value": "22k",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 1,
+     "row": 18,
+     "net": "COMPOUT"
+    },
+    {
+     "pad": "b",
+     "col": 2,
+     "row": 18,
+     "net": "THR"
+    }
+   ]
+  },
+  {
+   "ref": "C3",
+   "kind": "C",
+   "value": "10nF",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 12,
+     "row": 18,
+     "net": "MID_SYNC"
+    },
+    {
+     "pad": "b",
+     "col": 14,
+     "row": 18,
+     "net": "COMPOUT"
+    }
+   ]
+  },
+  {
+   "ref": "C9",
+   "kind": "C",
+   "value": "100nF",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 8,
+     "row": 19,
+     "net": "+12P"
+    },
+    {
+     "pad": "b",
+     "col": 10,
+     "row": 19,
+     "net": "GND"
+    }
+   ]
+  },
+  {
+   "ref": "RT2",
+   "kind": "RT",
+   "value": "2k multi",
+   "pads": [
+    {
+     "pad": "t1",
+     "col": 8,
+     "row": 20,
+     "net": "COMPOUT"
+    },
+    {
+     "pad": "t3",
+     "col": 10,
+     "row": 20,
+     "net": "RESET_MID"
+    },
+    {
+     "pad": "w",
+     "col": 9,
+     "row": 21,
+     "net": "RESET_MID"
+    }
+   ]
+  },
+  {
+   "ref": "D1",
+   "kind": "D",
+   "value": "1N4148",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 12,
+     "row": 20,
+     "net": "RESET_MID"
+    },
+    {
+     "pad": "k",
+     "col": 14,
+     "row": 20,
+     "net": "MID12"
+    }
+   ]
+  },
+  {
+   "ref": "D2",
+   "kind": "D",
+   "value": "1N4148",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 12,
+     "row": 21,
+     "net": "MID12"
+    },
+    {
+     "pad": "k",
+     "col": 14,
+     "row": 21,
+     "net": "SAWC"
+    }
+   ]
+  },
+  {
+   "ref": "R1",
+   "kind": "R",
+   "value": "100k 0.1%",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 2,
+     "row": 19,
+     "net": "SUM"
+    },
+    {
+     "pad": "b",
+     "col": 2,
+     "row": 21,
+     "net": "VOCT_IN"
+    }
+   ]
+  },
+  {
+   "ref": "R2",
+   "kind": "R",
+   "value": "220k",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 4,
+     "row": 19,
+     "net": "SUM"
+    },
+    {
+     "pad": "b",
+     "col": 4,
+     "row": 21,
+     "net": "TUNE_WIPER"
+    }
+   ]
+  },
+  {
+   "ref": "R3",
+   "kind": "R",
+   "value": "2M2",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 6,
+     "row": 19,
+     "net": "SUM"
+    },
+    {
+     "pad": "b",
+     "col": 6,
+     "row": 21,
+     "net": "FINE_WIPER"
+    }
+   ]
+  },
+  {
+   "ref": "R4",
+   "kind": "R",
+   "value": "499k 0.1%",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 8,
+     "row": 21,
+     "net": "SUM"
+    },
+    {
+     "pad": "b",
+     "col": 10,
+     "row": 21,
+     "net": "SW_A"
+    }
+   ]
+  },
+  {
+   "ref": "R5",
+   "kind": "R",
+   "value": "499k 0.1%",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 12,
+     "row": 22,
+     "net": "SUM"
+    },
+    {
+     "pad": "b",
+     "col": 14,
+     "row": 22,
+     "net": "SW_B"
+    }
+   ]
+  },
+  {
+   "ref": "R15",
+   "kind": "R",
+   "value": "10k",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 8,
+     "row": 22,
+     "net": "dc_saw"
+    },
+    {
+     "pad": "b",
+     "col": 10,
+     "row": 22,
+     "net": "U2A_M"
+    }
+   ]
+  },
+  {
+   "ref": "R16",
+   "kind": "R",
+   "value": "20k",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 12,
+     "row": 23,
+     "net": "U2A_OUT"
+    },
+    {
+     "pad": "b",
+     "col": 14,
+     "row": 23,
+     "net": "U2A_M"
+    }
+   ]
+  },
+  {
+   "ref": "R31",
+   "kind": "R",
+   "value": "22k",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 8,
+     "row": 24,
+     "net": "+12P"
+    },
+    {
+     "pad": "b",
+     "col": 10,
+     "row": 24,
+     "net": "VREFSAW"
+    }
+   ]
+  },
+  {
+   "ref": "R17",
+   "kind": "R",
+   "value": "1k",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 12,
+     "row": 24,
+     "net": "U2A_OUT"
+    },
+    {
+     "pad": "b",
+     "col": 14,
+     "row": 24,
+     "net": "SAW_OUT"
+    }
+   ]
+  },
+  {
+   "ref": "R26",
+   "kind": "R",
+   "value": "10k",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 8,
+     "row": 26,
+     "net": "ABSOUT"
+    },
+    {
+     "pad": "b",
+     "col": 10,
+     "row": 26,
+     "net": "ABSIN"
+    }
+   ]
+  },
+  {
+   "ref": "R25",
+   "kind": "R",
+   "value": "10k",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 12,
+     "row": 26,
+     "net": "ABSOUT"
+    },
+    {
+     "pad": "b",
+     "col": 14,
+     "row": 26,
+     "net": "ABSIN"
+    }
+   ]
+  },
+  {
+   "ref": "D4",
+   "kind": "D",
+   "value": "1N4148",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 8,
+     "row": 27,
+     "net": "X"
+    },
+    {
+     "pad": "k",
+     "col": 10,
+     "row": 27,
+     "net": "U2Cp"
+    }
+   ]
+  },
+  {
+   "ref": "C20",
+   "kind": "C",
+   "value": "100nF",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 12,
+     "row": 27,
+     "net": "VREFSAW"
+    },
+    {
+     "pad": "b",
+     "col": 14,
+     "row": 27,
+     "net": "GND"
+    }
+   ]
+  },
+  {
+   "ref": "D3",
+   "kind": "D",
+   "value": "1N4148",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 8,
+     "row": 28,
+     "net": "ABSOUT"
+    },
+    {
+     "pad": "k",
+     "col": 10,
+     "row": 28,
+     "net": "X"
+    }
+   ]
+  },
+  {
+   "ref": "C4",
+   "kind": "C",
+   "value": "47pF",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 12,
+     "row": 28,
+     "net": "X"
+    },
+    {
+     "pad": "b",
+     "col": 14,
+     "row": 28,
+     "net": "ABSOUT"
+    }
+   ]
+  },
+  {
+   "ref": "R32",
+   "kind": "R",
+   "value": "18k",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 8,
+     "row": 29,
+     "net": "VREFSAW"
+    },
+    {
+     "pad": "b",
+     "col": 10,
+     "row": 29,
+     "net": "GND"
+    }
+   ]
+  },
+  {
+   "ref": "R27",
+   "kind": "R",
+   "value": "10k",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 12,
+     "row": 29,
+     "net": "U2Cp"
+    },
+    {
+     "pad": "b",
+     "col": 14,
+     "row": 29,
+     "net": "VCEN_BUF"
+    }
+   ]
+  },
+  {
+   "ref": "C10",
+   "kind": "C",
+   "value": "100nF",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 8,
+     "row": 30,
+     "net": "+12P"
+    },
+    {
+     "pad": "b",
+     "col": 10,
+     "row": 30,
+     "net": "GND"
+    }
+   ]
+  },
+  {
+   "ref": "R35",
+   "kind": "R",
+   "value": "8k7",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 12,
+     "row": 30,
+     "net": "+12P"
+    },
+    {
+     "pad": "b",
+     "col": 14,
+     "row": 30,
+     "net": "VREFTRI"
+    }
+   ]
+  },
+  {
+   "ref": "R28",
+   "kind": "R",
+   "value": "10k",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 8,
+     "row": 31,
+     "net": "ABSOUT"
+    },
+    {
+     "pad": "b",
+     "col": 10,
+     "row": 31,
+     "net": "U2D_M"
+    }
+   ]
+  },
+  {
+   "ref": "R29",
+   "kind": "R",
+   "value": "40k",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 12,
+     "row": 31,
+     "net": "TRI_OUTNODE"
+    },
+    {
+     "pad": "b",
+     "col": 14,
+     "row": 31,
+     "net": "U2D_M"
+    }
+   ]
+  },
+  {
+   "ref": "R36",
+   "kind": "R",
+   "value": "18k",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 12,
+     "row": 32,
+     "net": "VREFTRI"
+    },
+    {
+     "pad": "b",
+     "col": 14,
+     "row": 32,
+     "net": "GND"
+    }
+   ]
+  },
+  {
+   "ref": "C22",
+   "kind": "C",
+   "value": "100nF",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 8,
+     "row": 32,
+     "net": "VREFTRI"
+    },
+    {
+     "pad": "b",
+     "col": 10,
+     "row": 32,
+     "net": "GND"
+    }
+   ]
+  },
+  {
+   "ref": "R30",
+   "kind": "R",
+   "value": "1k",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 8,
+     "row": 34,
+     "net": "TRI_OUTNODE"
+    },
+    {
+     "pad": "b",
+     "col": 10,
+     "row": 34,
+     "net": "TRI_OUT"
+    }
+   ]
+  },
+  {
+   "ref": "R18",
+   "kind": "R",
+   "value": "10k",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 8,
+     "row": 33,
+     "net": "PWM_WIPER"
+    },
+    {
+     "pad": "b",
+     "col": 10,
+     "row": 33,
+     "net": "U3A_M"
+    }
+   ]
+  },
+  {
+   "ref": "R19",
+   "kind": "R",
+   "value": "10k",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 12,
+     "row": 33,
+     "net": "VTHPWM"
+    },
+    {
+     "pad": "b",
+     "col": 14,
+     "row": 33,
+     "net": "U3A_M"
+    }
+   ]
+  },
+  {
+   "ref": "R37",
+   "kind": "R",
+   "value": "10k",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 8,
+     "row": 35,
+     "net": "+12P"
+    },
+    {
+     "pad": "b",
+     "col": 10,
+     "row": 35,
+     "net": "PWMREF"
+    }
+   ]
+  },
+  {
+   "ref": "C23",
+   "kind": "C",
+   "value": "100nF",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 12,
+     "row": 35,
+     "net": "PWMREF"
+    },
+    {
+     "pad": "b",
+     "col": 14,
+     "row": 35,
+     "net": "GND"
+    }
+   ]
+  },
+  {
+   "ref": "R20",
+   "kind": "R",
+   "value": "1M",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 12,
+     "row": 36,
+     "net": "COMP"
+    },
+    {
+     "pad": "b",
+     "col": 14,
+     "row": 36,
+     "net": "VTHPWM"
+    }
+   ]
+  },
+  {
+   "ref": "R38",
+   "kind": "R",
+   "value": "10k",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 8,
+     "row": 37,
+     "net": "PWMREF"
+    },
+    {
+     "pad": "b",
+     "col": 10,
+     "row": 37,
+     "net": "GND"
+    }
+   ]
+  },
+  {
+   "ref": "R33",
+   "kind": "R",
+   "value": "12k",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 12,
+     "row": 37,
+     "net": "+12P"
+    },
+    {
+     "pad": "b",
+     "col": 14,
+     "row": 37,
+     "net": "VCEN"
+    }
+   ]
+  },
+  {
+   "ref": "C11",
+   "kind": "C",
+   "value": "100nF",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 8,
+     "row": 38,
+     "net": "+12P"
+    },
+    {
+     "pad": "b",
+     "col": 10,
+     "row": 38,
+     "net": "GND"
+    }
+   ]
+  },
+  {
+   "ref": "R34",
+   "kind": "R",
+   "value": "12k",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 12,
+     "row": 39,
+     "net": "VCEN"
+    },
+    {
+     "pad": "b",
+     "col": 14,
+     "row": 39,
+     "net": "GND"
+    }
+   ]
+  },
+  {
+   "ref": "C21",
+   "kind": "C",
+   "value": "100nF",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 8,
+     "row": 39,
+     "net": "VCEN"
+    },
+    {
+     "pad": "b",
+     "col": 10,
+     "row": 39,
+     "net": "GND"
+    }
+   ]
+  },
+  {
+   "ref": "R21",
+   "kind": "R",
+   "value": "20k",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 8,
+     "row": 40,
+     "net": "COMP"
+    },
+    {
+     "pad": "b",
+     "col": 10,
+     "row": 40,
+     "net": "U3C_M"
+    }
+   ]
+  },
+  {
+   "ref": "R22",
+   "kind": "R",
+   "value": "10k",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 12,
+     "row": 40,
+     "net": "-5"
+    },
+    {
+     "pad": "b",
+     "col": 14,
+     "row": 40,
+     "net": "U3C_M"
+    }
+   ]
+  },
+  {
+   "ref": "R23",
+   "kind": "R",
+   "value": "10k",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 8,
+     "row": 41,
+     "net": "PULSE_OUTNODE"
+    },
+    {
+     "pad": "b",
+     "col": 10,
+     "row": 41,
+     "net": "U3C_M"
+    }
+   ]
+  },
+  {
+   "ref": "R24",
+   "kind": "R",
+   "value": "1k",
+   "pads": [
+    {
+     "pad": "a",
+     "col": 12,
+     "row": 41,
+     "net": "PULSE_OUTNODE"
+    },
+    {
+     "pad": "b",
+     "col": 14,
+     "row": 41,
+     "net": "PULSE_OUT"
+    }
+   ]
+  },
+  {
+   "ref": "U1",
+   "kind": "SOCK",
+   "value": "TL074 DIP14 socket",
+   "pads": [
+    {
+     "pad": "1",
+     "col": 3,
+     "row": 11,
+     "net": "dc_saw"
+    },
+    {
+     "pad": "14",
+     "col": 6,
+     "row": 11,
+     "net": "INT_OUT"
+    },
+    {
+     "pad": "2",
+     "col": 3,
+     "row": 12,
+     "net": "dc_saw"
+    },
+    {
+     "pad": "13",
+     "col": 6,
+     "row": 12,
+     "net": "INTN"
+    },
+    {
+     "pad": "3",
+     "col": 3,
+     "row": 13,
+     "net": "SAWC"
+    },
+    {
+     "pad": "12",
+     "col": 6,
+     "row": 13,
+     "net": "GND"
+    },
+    {
+     "pad": "4",
+     "col": 3,
+     "row": 14,
+     "net": "+12P"
+    },
+    {
+     "pad": "11",
+     "col": 6,
+     "row": 14,
+     "net": "-12P"
+    },
+    {
+     "pad": "5",
+     "col": 3,
+     "row": 15,
+     "net": "THR"
+    },
+    {
+     "pad": "10",
+     "col": 6,
+     "row": 15,
+     "net": "GND"
+    },
+    {
+     "pad": "6",
+     "col": 3,
+     "row": 16,
+     "net": "COMPIN"
+    },
+    {
+     "pad": "9",
+     "col": 6,
+     "row": 16,
+     "net": "SUM"
+    },
+    {
+     "pad": "7",
+     "col": 3,
+     "row": 17,
+     "net": "COMPOUT"
+    },
+    {
+     "pad": "8",
+     "col": 6,
+     "row": 17,
+     "net": "vc_sum"
+    }
+   ]
+  },
+  {
+   "ref": "U2",
+   "kind": "SOCK",
+   "value": "TL074 DIP14 socket",
+   "pads": [
+    {
+     "pad": "1",
+     "col": 3,
+     "row": 22,
+     "net": "U2A_OUT"
+    },
+    {
+     "pad": "14",
+     "col": 6,
+     "row": 22,
+     "net": "TRI_OUTNODE"
+    },
+    {
+     "pad": "2",
+     "col": 3,
+     "row": 23,
+     "net": "U2A_M"
+    },
+    {
+     "pad": "13",
+     "col": 6,
+     "row": 23,
+     "net": "U2D_M"
+    },
+    {
+     "pad": "3",
+     "col": 3,
+     "row": 24,
+     "net": "VREFSAW"
+    },
+    {
+     "pad": "12",
+     "col": 6,
+     "row": 24,
+     "net": "VREFTRI"
+    },
+    {
+     "pad": "4",
+     "col": 3,
+     "row": 25,
+     "net": "+12P"
+    },
+    {
+     "pad": "11",
+     "col": 6,
+     "row": 25,
+     "net": "-12P"
+    },
+    {
+     "pad": "5",
+     "col": 3,
+     "row": 26,
+     "net": "dc_saw"
+    },
+    {
+     "pad": "10",
+     "col": 6,
+     "row": 26,
+     "net": "U2Cp"
+    },
+    {
+     "pad": "6",
+     "col": 3,
+     "row": 27,
+     "net": "ABSOUT"
+    },
+    {
+     "pad": "9",
+     "col": 6,
+     "row": 27,
+     "net": "ABSIN"
+    },
+    {
+     "pad": "7",
+     "col": 3,
+     "row": 28,
+     "net": "X"
+    },
+    {
+     "pad": "8",
+     "col": 6,
+     "row": 28,
+     "net": "ABSOUT"
+    }
+   ]
+  },
+  {
+   "ref": "U3",
+   "kind": "SOCK",
+   "value": "TL074 DIP14 socket",
+   "pads": [
+    {
+     "pad": "1",
+     "col": 3,
+     "row": 32,
+     "net": "VTHPWM"
+    },
+    {
+     "pad": "14",
+     "col": 6,
+     "row": 32,
+     "net": "VCEN_BUF"
+    },
+    {
+     "pad": "2",
+     "col": 3,
+     "row": 33,
+     "net": "U3A_M"
+    },
+    {
+     "pad": "13",
+     "col": 6,
+     "row": 33,
+     "net": "VCEN_BUF"
+    },
+    {
+     "pad": "3",
+     "col": 3,
+     "row": 34,
+     "net": "PWMREF"
+    },
+    {
+     "pad": "12",
+     "col": 6,
+     "row": 34,
+     "net": "VCEN"
+    },
+    {
+     "pad": "4",
+     "col": 3,
+     "row": 35,
+     "net": "+12P"
+    },
+    {
+     "pad": "11",
+     "col": 6,
+     "row": 35,
+     "net": "-12P"
+    },
+    {
+     "pad": "5",
+     "col": 3,
+     "row": 36,
+     "net": "dc_saw"
+    },
+    {
+     "pad": "10",
+     "col": 6,
+     "row": 36,
+     "net": "GND"
+    },
+    {
+     "pad": "6",
+     "col": 3,
+     "row": 37,
+     "net": "VTHPWM"
+    },
+    {
+     "pad": "9",
+     "col": 6,
+     "row": 37,
+     "net": "U3C_M"
+    },
+    {
+     "pad": "7",
+     "col": 3,
+     "row": 38,
+     "net": "COMP"
+    },
+    {
+     "pad": "8",
+     "col": 6,
+     "row": 38,
+     "net": "PULSE_OUTNODE"
+    }
+   ]
+  },
+  {
+   "ref": "JPWR",
+   "kind": "HDR",
+   "value": "10-pin shrouded header",
+   "pads": [
+    {
+     "pad": "1",
+     "col": 2,
+     "row": 2,
+     "net": "-12H"
+    },
+    {
+     "pad": "2",
+     "col": 3,
+     "row": 2,
+     "net": "-12H"
+    },
+    {
+     "pad": "3",
+     "col": 4,
+     "row": 2,
+     "net": "GND"
+    },
+    {
+     "pad": "4",
+     "col": 5,
+     "row": 2,
+     "net": "GND"
+    },
+    {
+     "pad": "5",
+     "col": 6,
+     "row": 2,
+     "net": "GND"
+    },
+    {
+     "pad": "6",
+     "col": 6,
+     "row": 1,
+     "net": "GND"
+    },
+    {
+     "pad": "7",
+     "col": 5,
+     "row": 1,
+     "net": "GND"
+    },
+    {
+     "pad": "8",
+     "col": 4,
+     "row": 1,
+     "net": "GND"
+    },
+    {
+     "pad": "9",
+     "col": 3,
+     "row": 1,
+     "net": "+12H"
+    },
+    {
+     "pad": "10",
+     "col": 2,
+     "row": 1,
+     "net": "+12H"
+    }
+   ]
+  }
+ ],
+ "taps": [
+  {
+   "pad": "TAP_12P_PANEL",
+   "col": 15,
+   "row": 14,
+   "net": "+12P"
+  },
+  {
+   "pad": "TAP_N12P_PANEL",
+   "col": 15,
+   "row": 17,
+   "net": "-12P"
+  },
+  {
+   "pad": "TAP_GND_U1",
+   "col": 15,
+   "row": 20,
+   "net": "GND"
+  },
+  {
+   "pad": "SW_COMMON",
+   "col": 15,
+   "row": 19,
+   "net": "SUM"
+  },
+  {
+   "pad": "P4_GNDEND",
+   "col": 15,
+   "row": 16,
+   "net": "GND"
+  },
+  {
+   "pad": "TP_SAW",
+   "col": 15,
+   "row": 15,
+   "net": "dc_saw"
+  },
+  {
+   "pad": "TAP_GND_U2",
+   "col": 15,
+   "row": 25,
+   "net": "GND"
+  },
+  {
+   "pad": "TAP_5P_PANEL",
+   "col": 15,
+   "row": 34,
+   "net": "+5"
+  },
+  {
+   "pad": "TAP_N5_PANEL",
+   "col": 15,
+   "row": 37,
+   "net": "-5"
+  },
+  {
+   "pad": "TAP_GND_U3",
+   "col": 15,
+   "row": 39,
+   "net": "GND"
+  },
+  {
+   "pad": "P3_GNDEND",
+   "col": 15,
+   "row": 36,
+   "net": "GND"
+  },
+  {
+   "pad": "TAP_12P_PANEL2",
+   "col": 15,
+   "row": 21,
+   "net": "+12P"
+  }
+ ],
+ "nets": {
+  "+12H": [
+   "JPWR.9",
+   "JPWR.10",
+   "D5.a"
+  ],
+  "+12P": [
+   "U1.4",
+   "U2.4",
+   "U3.4",
+   "D5.k",
+   "C5.+",
+   "C7.a",
+   "U4.IN",
+   "C12.+",
+   "C13.a",
+   "R7.a",
+   "C2.b",
+   "R9.a",
+   "C9.a",
+   "R31.a",
+   "C10.a",
+   "R35.a",
+   "R37.a",
+   "R33.a",
+   "C11.a",
+   "TAP_12P_PANEL",
+   "TAP_12P_PANEL2"
+  ],
+  "+5": [
+   "U4.OUT",
+   "C14.+",
+   "C15.a",
+   "TAP_5P_PANEL"
+  ],
+  "-12H": [
+   "JPWR.1",
+   "JPWR.2",
+   "D6.k"
+  ],
+  "-12P": [
+   "U1.11",
+   "U2.11",
+   "U3.11",
+   "D6.a",
+   "C6.-",
+   "C8.a",
+   "U5.IN",
+   "C16.-",
+   "C17.a",
+   "TAP_N12P_PANEL"
+  ],
+  "-5": [
+   "U5.OUT",
+   "C18.-",
+   "C19.a",
+   "R22.a",
+   "TAP_N5_PANEL"
+  ],
+  "ABSIN": [
+   "U2.9",
+   "R26.b",
+   "R25.b"
+  ],
+  "ABSOUT": [
+   "U2.6",
+   "U2.8",
+   "R26.a",
+   "R25.a",
+   "D3.a",
+   "C4.b",
+   "R28.a"
+  ],
+  "BB": [
+   "Q1.B",
+   "RT1.w"
+  ],
+  "COMP": [
+   "U3.7",
+   "R20.a",
+   "R21.a"
+  ],
+  "COMPIN": [
+   "U1.6",
+   "R12.b"
+  ],
+  "COMPOUT": [
+   "U1.7",
+   "R11.a",
+   "C3.b",
+   "RT2.t1"
+  ],
+  "EMIT": [
+   "Q1.E",
+   "Q2.E",
+   "R13.a",
+   "R8.a"
+  ],
+  "FINE_WIPER": [
+   "R3.b"
+  ],
+  "FMATT_WIPER": [
+   "R13.b"
+  ],
+  "GND": [
+   "JPWR.3",
+   "JPWR.4",
+   "JPWR.5",
+   "JPWR.6",
+   "JPWR.7",
+   "JPWR.8",
+   "U1.12",
+   "U1.10",
+   "U3.10",
+   "C5.-",
+   "C6.+",
+   "C7.b",
+   "C8.b",
+   "U4.GND",
+   "U5.GND",
+   "C12.-",
+   "C13.b",
+   "C14.-",
+   "C15.b",
+   "C16.+",
+   "C17.b",
+   "C18.+",
+   "C19.b",
+   "RT1.t3",
+   "Q2.B",
+   "R10.b",
+   "C9.b",
+   "C20.b",
+   "R32.b",
+   "C10.b",
+   "R36.b",
+   "C22.b",
+   "C23.b",
+   "R38.b",
+   "C11.b",
+   "R34.b",
+   "C21.b",
+   "TAP_GND_U1",
+   "P4_GNDEND",
+   "TAP_GND_U2",
+   "TAP_GND_U3",
+   "P3_GNDEND"
+  ],
+  "INTN": [
+   "U1.13",
+   "Q1.C",
+   "R7.b",
+   "C1.a"
+  ],
+  "INT_OUT": [
+   "U1.14",
+   "C1.b",
+   "R8.b"
+  ],
+  "MID12": [
+   "D1.k",
+   "D2.a"
+  ],
+  "MID_SYNC": [
+   "R14.b",
+   "C3.a"
+  ],
+  "PULSE_OUT": [
+   "R24.b"
+  ],
+  "PULSE_OUTNODE": [
+   "U3.8",
+   "R23.a",
+   "R24.a"
+  ],
+  "PWMREF": [
+   "U3.3",
+   "R37.b",
+   "C23.a",
+   "R38.a"
+  ],
+  "PWM_WIPER": [
+   "R18.a"
+  ],
+  "RESET_MID": [
+   "RT2.t3",
+   "RT2.w",
+   "D1.a"
+  ],
+  "SAWC": [
+   "U1.3",
+   "Q2.C",
+   "C2.a",
+   "D2.k"
+  ],
+  "SAW_OUT": [
+   "R17.b"
+  ],
+  "SUM": [
+   "U1.9",
+   "R6.a",
+   "R1.a",
+   "R2.a",
+   "R3.a",
+   "R4.a",
+   "R5.a",
+   "SW_COMMON"
+  ],
+  "SW_A": [
+   "R4.b"
+  ],
+  "SW_B": [
+   "R5.b"
+  ],
+  "SYNC_TIP": [
+   "R14.a"
+  ],
+  "THR": [
+   "U1.5",
+   "R9.b",
+   "R10.a",
+   "R11.b"
+  ],
+  "TRI_OUT": [
+   "R30.b"
+  ],
+  "TRI_OUTNODE": [
+   "U2.14",
+   "R29.a",
+   "R30.a"
+  ],
+  "TUNE_WIPER": [
+   "R2.b"
+  ],
+  "U2A_M": [
+   "U2.2",
+   "R15.b",
+   "R16.b"
+  ],
+  "U2A_OUT": [
+   "U2.1",
+   "R16.a",
+   "R17.a"
+  ],
+  "U2Cp": [
+   "U2.10",
+   "D4.k",
+   "R27.a"
+  ],
+  "U2D_M": [
+   "U2.13",
+   "R28.b",
+   "R29.b"
+  ],
+  "U3A_M": [
+   "U3.2",
+   "R18.b",
+   "R19.b"
+  ],
+  "U3C_M": [
+   "U3.9",
+   "R21.b",
+   "R22.b",
+   "R23.b"
+  ],
+  "VCEN": [
+   "U3.12",
+   "R33.b",
+   "R34.a",
+   "C21.a"
+  ],
+  "VCEN_BUF": [
+   "U3.14",
+   "U3.13",
+   "R27.b"
+  ],
+  "VOCT_IN": [
+   "R1.b"
+  ],
+  "VREFSAW": [
+   "U2.3",
+   "R31.b",
+   "C20.a",
+   "R32.a"
+  ],
+  "VREFTRI": [
+   "U2.12",
+   "R35.b",
+   "R36.a",
+   "C22.a"
+  ],
+  "VTHPWM": [
+   "U3.1",
+   "U3.6",
+   "R19.a",
+   "R20.b"
+  ],
+  "X": [
+   "U2.7",
+   "D4.a",
+   "D3.k",
+   "C4.a"
+  ],
+  "dc_saw": [
+   "U1.1",
+   "U1.2",
+   "U2.5",
+   "U3.5",
+   "R12.a",
+   "R15.a",
+   "TP_SAW"
+  ],
+  "vc_sum": [
+   "U1.8",
+   "RT1.t1",
+   "R6.b"
+  ]
+ },
+ "links": [
+  {
+   "net": "+12H",
+   "from": "JPWR.10",
+   "from_rc": [
+    2,
+    1
+   ],
+   "to": "JPWR.9",
+   "to_rc": [
+    3,
+    1
+   ],
+   "span_holes": 1,
+   "colour": "red",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "+12H",
+   "from": "JPWR.9",
+   "from_rc": [
+    3,
+    1
+   ],
+   "to": "D5.a",
+   "to_rc": [
+    8,
+    2
+   ],
+   "span_holes": 5,
+   "colour": "red",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "+12P",
+   "from": "D5.k",
+   "from_rc": [
+    10,
+    2
+   ],
+   "to": "C5.+",
+   "to_rc": [
+    12,
+    2
+   ],
+   "span_holes": 2,
+   "colour": "red",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "+12P",
+   "from": "C5.+",
+   "from_rc": [
+    12,
+    2
+   ],
+   "to": "C7.a",
+   "to_rc": [
+    8,
+    5
+   ],
+   "span_holes": 4,
+   "colour": "red",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "+12P",
+   "from": "C7.a",
+   "from_rc": [
+    8,
+    5
+   ],
+   "to": "U4.IN",
+   "to_rc": [
+    11,
+    5
+   ],
+   "span_holes": 3,
+   "colour": "red",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "+12P",
+   "from": "U4.IN",
+   "from_rc": [
+    11,
+    5
+   ],
+   "to": "C12.+",
+   "to_rc": [
+    8,
+    7
+   ],
+   "span_holes": 3,
+   "colour": "red",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "+12P",
+   "from": "C12.+",
+   "from_rc": [
+    8,
+    7
+   ],
+   "to": "C13.a",
+   "to_rc": [
+    8,
+    8
+   ],
+   "span_holes": 1,
+   "colour": "red",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "+12P",
+   "from": "C13.a",
+   "from_rc": [
+    8,
+    8
+   ],
+   "to": "R7.a",
+   "to_rc": [
+    8,
+    12
+   ],
+   "span_holes": 4,
+   "colour": "red",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "+12P",
+   "from": "R7.a",
+   "from_rc": [
+    8,
+    12
+   ],
+   "to": "R9.a",
+   "to_rc": [
+    1,
+    14
+   ],
+   "span_holes": 7,
+   "colour": "red",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "+12P",
+   "from": "R9.a",
+   "from_rc": [
+    1,
+    14
+   ],
+   "to": "U1.4",
+   "to_rc": [
+    3,
+    14
+   ],
+   "span_holes": 2,
+   "colour": "red",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "+12P",
+   "from": "U1.4",
+   "from_rc": [
+    3,
+    14
+   ],
+   "to": "C2.b",
+   "to_rc": [
+    11,
+    14
+   ],
+   "span_holes": 8,
+   "colour": "red",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "+12P",
+   "from": "C2.b",
+   "from_rc": [
+    11,
+    14
+   ],
+   "to": "TAP_12P_PANEL",
+   "to_rc": [
+    15,
+    14
+   ],
+   "span_holes": 4,
+   "colour": "red",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "+12P",
+   "from": "TAP_12P_PANEL",
+   "from_rc": [
+    15,
+    14
+   ],
+   "to": "C9.a",
+   "to_rc": [
+    8,
+    19
+   ],
+   "span_holes": 7,
+   "colour": "red",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "+12P",
+   "from": "C9.a",
+   "from_rc": [
+    8,
+    19
+   ],
+   "to": "TAP_12P_PANEL2",
+   "to_rc": [
+    15,
+    21
+   ],
+   "span_holes": 7,
+   "colour": "red",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "+12P",
+   "from": "TAP_12P_PANEL2",
+   "from_rc": [
+    15,
+    21
+   ],
+   "to": "R31.a",
+   "to_rc": [
+    8,
+    24
+   ],
+   "span_holes": 7,
+   "colour": "red",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "+12P",
+   "from": "R31.a",
+   "from_rc": [
+    8,
+    24
+   ],
+   "to": "U2.4",
+   "to_rc": [
+    3,
+    25
+   ],
+   "span_holes": 5,
+   "colour": "red",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "+12P",
+   "from": "U2.4",
+   "from_rc": [
+    3,
+    25
+   ],
+   "to": "C10.a",
+   "to_rc": [
+    8,
+    30
+   ],
+   "span_holes": 5,
+   "colour": "red",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "+12P",
+   "from": "C10.a",
+   "from_rc": [
+    8,
+    30
+   ],
+   "to": "R35.a",
+   "to_rc": [
+    12,
+    30
+   ],
+   "span_holes": 4,
+   "colour": "red",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "+12P",
+   "from": "R35.a",
+   "from_rc": [
+    12,
+    30
+   ],
+   "to": "U3.4",
+   "to_rc": [
+    3,
+    35
+   ],
+   "span_holes": 9,
+   "colour": "red",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "+12P",
+   "from": "U3.4",
+   "from_rc": [
+    3,
+    35
+   ],
+   "to": "R37.a",
+   "to_rc": [
+    8,
+    35
+   ],
+   "span_holes": 5,
+   "colour": "red",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "+12P",
+   "from": "R37.a",
+   "from_rc": [
+    8,
+    35
+   ],
+   "to": "R33.a",
+   "to_rc": [
+    12,
+    37
+   ],
+   "span_holes": 4,
+   "colour": "red",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "+12P",
+   "from": "R33.a",
+   "from_rc": [
+    12,
+    37
+   ],
+   "to": "C11.a",
+   "to_rc": [
+    8,
+    38
+   ],
+   "span_holes": 4,
+   "colour": "red",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "+5",
+   "from": "U4.OUT",
+   "from_rc": [
+    13,
+    5
+   ],
+   "to": "C15.a",
+   "to_rc": [
+    15,
+    7
+   ],
+   "span_holes": 2,
+   "colour": "red",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "+5",
+   "from": "C15.a",
+   "from_rc": [
+    15,
+    7
+   ],
+   "to": "C14.+",
+   "to_rc": [
+    13,
+    9
+   ],
+   "span_holes": 2,
+   "colour": "red",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "+5",
+   "from": "C14.+",
+   "from_rc": [
+    13,
+    9
+   ],
+   "to": "TAP_5P_PANEL",
+   "to_rc": [
+    15,
+    34
+   ],
+   "span_holes": 25,
+   "colour": "red",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "-12H",
+   "from": "JPWR.1",
+   "from_rc": [
+    2,
+    2
+   ],
+   "to": "JPWR.2",
+   "to_rc": [
+    3,
+    2
+   ],
+   "span_holes": 1,
+   "colour": "black",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "-12H",
+   "from": "JPWR.2",
+   "from_rc": [
+    3,
+    2
+   ],
+   "to": "D6.k",
+   "to_rc": [
+    8,
+    3
+   ],
+   "span_holes": 5,
+   "colour": "black",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "-12P",
+   "from": "D6.a",
+   "from_rc": [
+    10,
+    3
+   ],
+   "to": "C6.-",
+   "to_rc": [
+    12,
+    4
+   ],
+   "span_holes": 2,
+   "colour": "black",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "-12P",
+   "from": "C6.-",
+   "from_rc": [
+    12,
+    4
+   ],
+   "to": "C8.a",
+   "to_rc": [
+    8,
+    6
+   ],
+   "span_holes": 4,
+   "colour": "black",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "-12P",
+   "from": "C8.a",
+   "from_rc": [
+    8,
+    6
+   ],
+   "to": "U5.IN",
+   "to_rc": [
+    12,
+    7
+   ],
+   "span_holes": 4,
+   "colour": "black",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "-12P",
+   "from": "U5.IN",
+   "from_rc": [
+    12,
+    7
+   ],
+   "to": "C16.-",
+   "to_rc": [
+    10,
+    9
+   ],
+   "span_holes": 2,
+   "colour": "black",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "-12P",
+   "from": "C16.-",
+   "from_rc": [
+    10,
+    9
+   ],
+   "to": "C17.a",
+   "to_rc": [
+    8,
+    10
+   ],
+   "span_holes": 2,
+   "colour": "black",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "-12P",
+   "from": "C17.a",
+   "from_rc": [
+    8,
+    10
+   ],
+   "to": "U1.11",
+   "to_rc": [
+    6,
+    14
+   ],
+   "span_holes": 4,
+   "colour": "black",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "-12P",
+   "from": "U1.11",
+   "from_rc": [
+    6,
+    14
+   ],
+   "to": "TAP_N12P_PANEL",
+   "to_rc": [
+    15,
+    17
+   ],
+   "span_holes": 9,
+   "colour": "black",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "-12P",
+   "from": "TAP_N12P_PANEL",
+   "from_rc": [
+    15,
+    17
+   ],
+   "to": "U2.11",
+   "to_rc": [
+    6,
+    25
+   ],
+   "span_holes": 9,
+   "colour": "black",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "-12P",
+   "from": "U2.11",
+   "from_rc": [
+    6,
+    25
+   ],
+   "to": "U3.11",
+   "to_rc": [
+    6,
+    35
+   ],
+   "span_holes": 10,
+   "colour": "black",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "-5",
+   "from": "U5.OUT",
+   "from_rc": [
+    13,
+    7
+   ],
+   "to": "C19.a",
+   "to_rc": [
+    15,
+    9
+   ],
+   "span_holes": 2,
+   "colour": "black",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "-5",
+   "from": "C19.a",
+   "from_rc": [
+    15,
+    9
+   ],
+   "to": "C18.-",
+   "to_rc": [
+    13,
+    10
+   ],
+   "span_holes": 2,
+   "colour": "black",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "-5",
+   "from": "C18.-",
+   "from_rc": [
+    13,
+    10
+   ],
+   "to": "TAP_N5_PANEL",
+   "to_rc": [
+    15,
+    37
+   ],
+   "span_holes": 27,
+   "colour": "black",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "-5",
+   "from": "TAP_N5_PANEL",
+   "from_rc": [
+    15,
+    37
+   ],
+   "to": "R22.a",
+   "to_rc": [
+    12,
+    40
+   ],
+   "span_holes": 3,
+   "colour": "black",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "ABSIN",
+   "from": "U2.9",
+   "from_rc": [
+    6,
+    27
+   ],
+   "to": "R26.b",
+   "to_rc": [
+    10,
+    26
+   ],
+   "span_holes": 4,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "ABSIN",
+   "from": "R26.b",
+   "from_rc": [
+    10,
+    26
+   ],
+   "to": "R25.b",
+   "to_rc": [
+    14,
+    26
+   ],
+   "span_holes": 4,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "ABSOUT",
+   "from": "U2.6",
+   "from_rc": [
+    3,
+    27
+   ],
+   "to": "U2.8",
+   "to_rc": [
+    6,
+    28
+   ],
+   "span_holes": 3,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "ABSOUT",
+   "from": "U2.8",
+   "from_rc": [
+    6,
+    28
+   ],
+   "to": "D3.a",
+   "to_rc": [
+    8,
+    28
+   ],
+   "span_holes": 2,
+   "colour": "yellow",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "ABSOUT",
+   "from": "D3.a",
+   "from_rc": [
+    8,
+    28
+   ],
+   "to": "R26.a",
+   "to_rc": [
+    8,
+    26
+   ],
+   "span_holes": 2,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "ABSOUT",
+   "from": "R26.a",
+   "from_rc": [
+    8,
+    26
+   ],
+   "to": "R25.a",
+   "to_rc": [
+    12,
+    26
+   ],
+   "span_holes": 4,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "ABSOUT",
+   "from": "R25.a",
+   "from_rc": [
+    12,
+    26
+   ],
+   "to": "C4.b",
+   "to_rc": [
+    14,
+    28
+   ],
+   "span_holes": 2,
+   "colour": "yellow",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "ABSOUT",
+   "from": "C4.b",
+   "from_rc": [
+    14,
+    28
+   ],
+   "to": "R28.a",
+   "to_rc": [
+    8,
+    31
+   ],
+   "span_holes": 6,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "BB",
+   "from": "Q1.B",
+   "from_rc": [
+    10,
+    11
+   ],
+   "to": "RT1.w",
+   "to_rc": [
+    14,
+    12
+   ],
+   "span_holes": 4,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "COMP",
+   "from": "U3.7",
+   "from_rc": [
+    3,
+    38
+   ],
+   "to": "R21.a",
+   "to_rc": [
+    8,
+    40
+   ],
+   "span_holes": 5,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "COMP",
+   "from": "R21.a",
+   "from_rc": [
+    8,
+    40
+   ],
+   "to": "R20.a",
+   "to_rc": [
+    12,
+    36
+   ],
+   "span_holes": 4,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "COMPIN",
+   "from": "U1.6",
+   "from_rc": [
+    3,
+    16
+   ],
+   "to": "R12.b",
+   "to_rc": [
+    15,
+    12
+   ],
+   "span_holes": 12,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "COMPOUT",
+   "from": "U1.7",
+   "from_rc": [
+    3,
+    17
+   ],
+   "to": "R11.a",
+   "to_rc": [
+    1,
+    18
+   ],
+   "span_holes": 2,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "COMPOUT",
+   "from": "R11.a",
+   "from_rc": [
+    1,
+    18
+   ],
+   "to": "RT2.t1",
+   "to_rc": [
+    8,
+    20
+   ],
+   "span_holes": 7,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "COMPOUT",
+   "from": "RT2.t1",
+   "from_rc": [
+    8,
+    20
+   ],
+   "to": "C3.b",
+   "to_rc": [
+    14,
+    18
+   ],
+   "span_holes": 6,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "EMIT",
+   "from": "Q1.E",
+   "from_rc": [
+    9,
+    11
+   ],
+   "to": "Q2.E",
+   "to_rc": [
+    9,
+    13
+   ],
+   "span_holes": 2,
+   "colour": "yellow",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "EMIT",
+   "from": "Q2.E",
+   "from_rc": [
+    9,
+    13
+   ],
+   "to": "R13.a",
+   "to_rc": [
+    13,
+    13
+   ],
+   "span_holes": 4,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "EMIT",
+   "from": "R13.a",
+   "from_rc": [
+    13,
+    13
+   ],
+   "to": "R8.a",
+   "to_rc": [
+    8,
+    17
+   ],
+   "span_holes": 5,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "GND",
+   "from": "JPWR.8",
+   "from_rc": [
+    4,
+    1
+   ],
+   "to": "JPWR.7",
+   "to_rc": [
+    5,
+    1
+   ],
+   "span_holes": 1,
+   "colour": "black",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "GND",
+   "from": "JPWR.7",
+   "from_rc": [
+    5,
+    1
+   ],
+   "to": "JPWR.6",
+   "to_rc": [
+    6,
+    1
+   ],
+   "span_holes": 1,
+   "colour": "black",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "GND",
+   "from": "JPWR.6",
+   "from_rc": [
+    6,
+    1
+   ],
+   "to": "JPWR.3",
+   "to_rc": [
+    4,
+    2
+   ],
+   "span_holes": 2,
+   "colour": "black",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "GND",
+   "from": "JPWR.3",
+   "from_rc": [
+    4,
+    2
+   ],
+   "to": "JPWR.4",
+   "to_rc": [
+    5,
+    2
+   ],
+   "span_holes": 1,
+   "colour": "black",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "GND",
+   "from": "JPWR.4",
+   "from_rc": [
+    5,
+    2
+   ],
+   "to": "JPWR.5",
+   "to_rc": [
+    6,
+    2
+   ],
+   "span_holes": 1,
+   "colour": "black",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "GND",
+   "from": "JPWR.5",
+   "from_rc": [
+    6,
+    2
+   ],
+   "to": "C5.-",
+   "to_rc": [
+    14,
+    2
+   ],
+   "span_holes": 8,
+   "colour": "black",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "GND",
+   "from": "C5.-",
+   "from_rc": [
+    14,
+    2
+   ],
+   "to": "C6.+",
+   "to_rc": [
+    14,
+    4
+   ],
+   "span_holes": 2,
+   "colour": "black",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "GND",
+   "from": "C6.+",
+   "from_rc": [
+    14,
+    4
+   ],
+   "to": "C7.b",
+   "to_rc": [
+    10,
+    5
+   ],
+   "span_holes": 4,
+   "colour": "black",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "GND",
+   "from": "C7.b",
+   "from_rc": [
+    10,
+    5
+   ],
+   "to": "U4.GND",
+   "to_rc": [
+    12,
+    5
+   ],
+   "span_holes": 2,
+   "colour": "black",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "GND",
+   "from": "U4.GND",
+   "from_rc": [
+    12,
+    5
+   ],
+   "to": "C8.b",
+   "to_rc": [
+    10,
+    6
+   ],
+   "span_holes": 2,
+   "colour": "black",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "GND",
+   "from": "C8.b",
+   "from_rc": [
+    10,
+    6
+   ],
+   "to": "C12.-",
+   "to_rc": [
+    9,
+    7
+   ],
+   "span_holes": 1,
+   "colour": "black",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "GND",
+   "from": "C12.-",
+   "from_rc": [
+    9,
+    7
+   ],
+   "to": "U5.GND",
+   "to_rc": [
+    11,
+    7
+   ],
+   "span_holes": 2,
+   "colour": "black",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "GND",
+   "from": "U5.GND",
+   "from_rc": [
+    11,
+    7
+   ],
+   "to": "C13.b",
+   "to_rc": [
+    9,
+    8
+   ],
+   "span_holes": 2,
+   "colour": "black",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "GND",
+   "from": "C13.b",
+   "from_rc": [
+    9,
+    8
+   ],
+   "to": "C15.b",
+   "to_rc": [
+    15,
+    8
+   ],
+   "span_holes": 6,
+   "colour": "black",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "GND",
+   "from": "C15.b",
+   "from_rc": [
+    15,
+    8
+   ],
+   "to": "C16.+",
+   "to_rc": [
+    8,
+    9
+   ],
+   "span_holes": 7,
+   "colour": "black",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "GND",
+   "from": "C16.+",
+   "from_rc": [
+    8,
+    9
+   ],
+   "to": "C14.-",
+   "to_rc": [
+    11,
+    9
+   ],
+   "span_holes": 3,
+   "colour": "black",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "GND",
+   "from": "C14.-",
+   "from_rc": [
+    11,
+    9
+   ],
+   "to": "C17.b",
+   "to_rc": [
+    9,
+    10
+   ],
+   "span_holes": 2,
+   "colour": "black",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "GND",
+   "from": "C17.b",
+   "from_rc": [
+    9,
+    10
+   ],
+   "to": "C18.+",
+   "to_rc": [
+    12,
+    10
+   ],
+   "span_holes": 3,
+   "colour": "black",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "GND",
+   "from": "C18.+",
+   "from_rc": [
+    12,
+    10
+   ],
+   "to": "C19.b",
+   "to_rc": [
+    15,
+    10
+   ],
+   "span_holes": 3,
+   "colour": "black",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "GND",
+   "from": "C19.b",
+   "from_rc": [
+    15,
+    10
+   ],
+   "to": "RT1.t3",
+   "to_rc": [
+    15,
+    11
+   ],
+   "span_holes": 1,
+   "colour": "black",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "GND",
+   "from": "RT1.t3",
+   "from_rc": [
+    15,
+    11
+   ],
+   "to": "U1.12",
+   "to_rc": [
+    6,
+    13
+   ],
+   "span_holes": 9,
+   "colour": "black",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "GND",
+   "from": "U1.12",
+   "from_rc": [
+    6,
+    13
+   ],
+   "to": "Q2.B",
+   "to_rc": [
+    10,
+    13
+   ],
+   "span_holes": 4,
+   "colour": "black",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "GND",
+   "from": "Q2.B",
+   "from_rc": [
+    10,
+    13
+   ],
+   "to": "U1.10",
+   "to_rc": [
+    6,
+    15
+   ],
+   "span_holes": 4,
+   "colour": "black",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "GND",
+   "from": "U1.10",
+   "from_rc": [
+    6,
+    15
+   ],
+   "to": "R10.b",
+   "to_rc": [
+    2,
+    16
+   ],
+   "span_holes": 4,
+   "colour": "black",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "GND",
+   "from": "R10.b",
+   "from_rc": [
+    2,
+    16
+   ],
+   "to": "P4_GNDEND",
+   "to_rc": [
+    15,
+    16
+   ],
+   "span_holes": 13,
+   "colour": "black",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "GND",
+   "from": "P4_GNDEND",
+   "from_rc": [
+    15,
+    16
+   ],
+   "to": "C9.b",
+   "to_rc": [
+    10,
+    19
+   ],
+   "span_holes": 5,
+   "colour": "black",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "GND",
+   "from": "C9.b",
+   "from_rc": [
+    10,
+    19
+   ],
+   "to": "TAP_GND_U1",
+   "to_rc": [
+    15,
+    20
+   ],
+   "span_holes": 5,
+   "colour": "black",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "GND",
+   "from": "TAP_GND_U1",
+   "from_rc": [
+    15,
+    20
+   ],
+   "to": "TAP_GND_U2",
+   "to_rc": [
+    15,
+    25
+   ],
+   "span_holes": 5,
+   "colour": "black",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "GND",
+   "from": "TAP_GND_U2",
+   "from_rc": [
+    15,
+    25
+   ],
+   "to": "C20.b",
+   "to_rc": [
+    14,
+    27
+   ],
+   "span_holes": 2,
+   "colour": "black",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "GND",
+   "from": "C20.b",
+   "from_rc": [
+    14,
+    27
+   ],
+   "to": "R32.b",
+   "to_rc": [
+    10,
+    29
+   ],
+   "span_holes": 4,
+   "colour": "black",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "GND",
+   "from": "R32.b",
+   "from_rc": [
+    10,
+    29
+   ],
+   "to": "C10.b",
+   "to_rc": [
+    10,
+    30
+   ],
+   "span_holes": 1,
+   "colour": "black",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "GND",
+   "from": "C10.b",
+   "from_rc": [
+    10,
+    30
+   ],
+   "to": "C22.b",
+   "to_rc": [
+    10,
+    32
+   ],
+   "span_holes": 2,
+   "colour": "black",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "GND",
+   "from": "C22.b",
+   "from_rc": [
+    10,
+    32
+   ],
+   "to": "R36.b",
+   "to_rc": [
+    14,
+    32
+   ],
+   "span_holes": 4,
+   "colour": "black",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "GND",
+   "from": "R36.b",
+   "from_rc": [
+    14,
+    32
+   ],
+   "to": "C23.b",
+   "to_rc": [
+    14,
+    35
+   ],
+   "span_holes": 3,
+   "colour": "black",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "GND",
+   "from": "C23.b",
+   "from_rc": [
+    14,
+    35
+   ],
+   "to": "U3.10",
+   "to_rc": [
+    6,
+    36
+   ],
+   "span_holes": 8,
+   "colour": "black",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "GND",
+   "from": "U3.10",
+   "from_rc": [
+    6,
+    36
+   ],
+   "to": "P3_GNDEND",
+   "to_rc": [
+    15,
+    36
+   ],
+   "span_holes": 9,
+   "colour": "black",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "GND",
+   "from": "P3_GNDEND",
+   "from_rc": [
+    15,
+    36
+   ],
+   "to": "R38.b",
+   "to_rc": [
+    10,
+    37
+   ],
+   "span_holes": 5,
+   "colour": "black",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "GND",
+   "from": "R38.b",
+   "from_rc": [
+    10,
+    37
+   ],
+   "to": "C11.b",
+   "to_rc": [
+    10,
+    38
+   ],
+   "span_holes": 1,
+   "colour": "black",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "GND",
+   "from": "C11.b",
+   "from_rc": [
+    10,
+    38
+   ],
+   "to": "C21.b",
+   "to_rc": [
+    10,
+    39
+   ],
+   "span_holes": 1,
+   "colour": "black",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "GND",
+   "from": "C21.b",
+   "from_rc": [
+    10,
+    39
+   ],
+   "to": "R34.b",
+   "to_rc": [
+    14,
+    39
+   ],
+   "span_holes": 4,
+   "colour": "black",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "GND",
+   "from": "R34.b",
+   "from_rc": [
+    14,
+    39
+   ],
+   "to": "TAP_GND_U3",
+   "to_rc": [
+    15,
+    39
+   ],
+   "span_holes": 1,
+   "colour": "black",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "INTN",
+   "from": "U1.13",
+   "from_rc": [
+    6,
+    12
+   ],
+   "to": "C1.a",
+   "to_rc": [
+    8,
+    15
+   ],
+   "span_holes": 3,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "INTN",
+   "from": "C1.a",
+   "from_rc": [
+    8,
+    15
+   ],
+   "to": "R7.b",
+   "to_rc": [
+    10,
+    12
+   ],
+   "span_holes": 3,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "INTN",
+   "from": "R7.b",
+   "from_rc": [
+    10,
+    12
+   ],
+   "to": "Q1.C",
+   "to_rc": [
+    11,
+    11
+   ],
+   "span_holes": 1,
+   "colour": "yellow",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "INT_OUT",
+   "from": "U1.14",
+   "from_rc": [
+    6,
+    11
+   ],
+   "to": "C1.b",
+   "to_rc": [
+    10,
+    15
+   ],
+   "span_holes": 4,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "INT_OUT",
+   "from": "C1.b",
+   "from_rc": [
+    10,
+    15
+   ],
+   "to": "R8.b",
+   "to_rc": [
+    10,
+    17
+   ],
+   "span_holes": 2,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "MID12",
+   "from": "D1.k",
+   "from_rc": [
+    14,
+    20
+   ],
+   "to": "D2.a",
+   "to_rc": [
+    12,
+    21
+   ],
+   "span_holes": 2,
+   "colour": "yellow",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "MID_SYNC",
+   "from": "R14.b",
+   "from_rc": [
+    10,
+    16
+   ],
+   "to": "C3.a",
+   "to_rc": [
+    12,
+    18
+   ],
+   "span_holes": 2,
+   "colour": "yellow",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "PULSE_OUTNODE",
+   "from": "U3.8",
+   "from_rc": [
+    6,
+    38
+   ],
+   "to": "R23.a",
+   "to_rc": [
+    8,
+    41
+   ],
+   "span_holes": 3,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "PULSE_OUTNODE",
+   "from": "R23.a",
+   "from_rc": [
+    8,
+    41
+   ],
+   "to": "R24.a",
+   "to_rc": [
+    12,
+    41
+   ],
+   "span_holes": 4,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "PWMREF",
+   "from": "U3.3",
+   "from_rc": [
+    3,
+    34
+   ],
+   "to": "R38.a",
+   "to_rc": [
+    8,
+    37
+   ],
+   "span_holes": 5,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "PWMREF",
+   "from": "R38.a",
+   "from_rc": [
+    8,
+    37
+   ],
+   "to": "R37.b",
+   "to_rc": [
+    10,
+    35
+   ],
+   "span_holes": 2,
+   "colour": "yellow",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "PWMREF",
+   "from": "R37.b",
+   "from_rc": [
+    10,
+    35
+   ],
+   "to": "C23.a",
+   "to_rc": [
+    12,
+    35
+   ],
+   "span_holes": 2,
+   "colour": "yellow",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "RESET_MID",
+   "from": "RT2.t3",
+   "from_rc": [
+    10,
+    20
+   ],
+   "to": "RT2.w",
+   "to_rc": [
+    9,
+    21
+   ],
+   "span_holes": 1,
+   "colour": "yellow",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "RESET_MID",
+   "from": "RT2.w",
+   "from_rc": [
+    9,
+    21
+   ],
+   "to": "D1.a",
+   "to_rc": [
+    12,
+    20
+   ],
+   "span_holes": 3,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "SAWC",
+   "from": "U1.3",
+   "from_rc": [
+    3,
+    13
+   ],
+   "to": "C2.a",
+   "to_rc": [
+    9,
+    14
+   ],
+   "span_holes": 6,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "SAWC",
+   "from": "C2.a",
+   "from_rc": [
+    9,
+    14
+   ],
+   "to": "Q2.C",
+   "to_rc": [
+    11,
+    13
+   ],
+   "span_holes": 2,
+   "colour": "yellow",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "SAWC",
+   "from": "Q2.C",
+   "from_rc": [
+    11,
+    13
+   ],
+   "to": "D2.k",
+   "to_rc": [
+    14,
+    21
+   ],
+   "span_holes": 8,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "SUM",
+   "from": "U1.9",
+   "from_rc": [
+    6,
+    16
+   ],
+   "to": "R3.a",
+   "to_rc": [
+    6,
+    19
+   ],
+   "span_holes": 3,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "SUM",
+   "from": "R3.a",
+   "from_rc": [
+    6,
+    19
+   ],
+   "to": "R2.a",
+   "to_rc": [
+    4,
+    19
+   ],
+   "span_holes": 2,
+   "colour": "yellow",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "SUM",
+   "from": "R2.a",
+   "from_rc": [
+    4,
+    19
+   ],
+   "to": "R1.a",
+   "to_rc": [
+    2,
+    19
+   ],
+   "span_holes": 2,
+   "colour": "yellow",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "SUM",
+   "from": "R1.a",
+   "from_rc": [
+    2,
+    19
+   ],
+   "to": "R4.a",
+   "to_rc": [
+    8,
+    21
+   ],
+   "span_holes": 6,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "SUM",
+   "from": "R4.a",
+   "from_rc": [
+    8,
+    21
+   ],
+   "to": "R5.a",
+   "to_rc": [
+    12,
+    22
+   ],
+   "span_holes": 4,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "SUM",
+   "from": "R5.a",
+   "from_rc": [
+    12,
+    22
+   ],
+   "to": "SW_COMMON",
+   "to_rc": [
+    15,
+    19
+   ],
+   "span_holes": 3,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "SUM",
+   "from": "SW_COMMON",
+   "from_rc": [
+    15,
+    19
+   ],
+   "to": "R6.a",
+   "to_rc": [
+    12,
+    15
+   ],
+   "span_holes": 4,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "THR",
+   "from": "U1.5",
+   "from_rc": [
+    3,
+    15
+   ],
+   "to": "R9.b",
+   "to_rc": [
+    2,
+    14
+   ],
+   "span_holes": 1,
+   "colour": "yellow",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "THR",
+   "from": "R9.b",
+   "from_rc": [
+    2,
+    14
+   ],
+   "to": "R10.a",
+   "to_rc": [
+    1,
+    16
+   ],
+   "span_holes": 2,
+   "colour": "yellow",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "THR",
+   "from": "R10.a",
+   "from_rc": [
+    1,
+    16
+   ],
+   "to": "R11.b",
+   "to_rc": [
+    2,
+    18
+   ],
+   "span_holes": 2,
+   "colour": "yellow",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "TRI_OUTNODE",
+   "from": "U2.14",
+   "from_rc": [
+    6,
+    22
+   ],
+   "to": "R29.a",
+   "to_rc": [
+    12,
+    31
+   ],
+   "span_holes": 9,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "TRI_OUTNODE",
+   "from": "R29.a",
+   "from_rc": [
+    12,
+    31
+   ],
+   "to": "R30.a",
+   "to_rc": [
+    8,
+    34
+   ],
+   "span_holes": 4,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "U2A_M",
+   "from": "U2.2",
+   "from_rc": [
+    3,
+    23
+   ],
+   "to": "R15.b",
+   "to_rc": [
+    10,
+    22
+   ],
+   "span_holes": 7,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "U2A_M",
+   "from": "R15.b",
+   "from_rc": [
+    10,
+    22
+   ],
+   "to": "R16.b",
+   "to_rc": [
+    14,
+    23
+   ],
+   "span_holes": 4,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "U2A_OUT",
+   "from": "U2.1",
+   "from_rc": [
+    3,
+    22
+   ],
+   "to": "R16.a",
+   "to_rc": [
+    12,
+    23
+   ],
+   "span_holes": 9,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "U2A_OUT",
+   "from": "R16.a",
+   "from_rc": [
+    12,
+    23
+   ],
+   "to": "R17.a",
+   "to_rc": [
+    12,
+    24
+   ],
+   "span_holes": 1,
+   "colour": "yellow",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "U2Cp",
+   "from": "U2.10",
+   "from_rc": [
+    6,
+    26
+   ],
+   "to": "D4.k",
+   "to_rc": [
+    10,
+    27
+   ],
+   "span_holes": 4,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "U2Cp",
+   "from": "D4.k",
+   "from_rc": [
+    10,
+    27
+   ],
+   "to": "R27.a",
+   "to_rc": [
+    12,
+    29
+   ],
+   "span_holes": 2,
+   "colour": "yellow",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "U2D_M",
+   "from": "U2.13",
+   "from_rc": [
+    6,
+    23
+   ],
+   "to": "R28.b",
+   "to_rc": [
+    10,
+    31
+   ],
+   "span_holes": 8,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "U2D_M",
+   "from": "R28.b",
+   "from_rc": [
+    10,
+    31
+   ],
+   "to": "R29.b",
+   "to_rc": [
+    14,
+    31
+   ],
+   "span_holes": 4,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "U3A_M",
+   "from": "U3.2",
+   "from_rc": [
+    3,
+    33
+   ],
+   "to": "R18.b",
+   "to_rc": [
+    10,
+    33
+   ],
+   "span_holes": 7,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "U3A_M",
+   "from": "R18.b",
+   "from_rc": [
+    10,
+    33
+   ],
+   "to": "R19.b",
+   "to_rc": [
+    14,
+    33
+   ],
+   "span_holes": 4,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "U3C_M",
+   "from": "U3.9",
+   "from_rc": [
+    6,
+    37
+   ],
+   "to": "R21.b",
+   "to_rc": [
+    10,
+    40
+   ],
+   "span_holes": 4,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "U3C_M",
+   "from": "R21.b",
+   "from_rc": [
+    10,
+    40
+   ],
+   "to": "R23.b",
+   "to_rc": [
+    10,
+    41
+   ],
+   "span_holes": 1,
+   "colour": "yellow",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "U3C_M",
+   "from": "R23.b",
+   "from_rc": [
+    10,
+    41
+   ],
+   "to": "R22.b",
+   "to_rc": [
+    14,
+    40
+   ],
+   "span_holes": 4,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "VCEN",
+   "from": "U3.12",
+   "from_rc": [
+    6,
+    34
+   ],
+   "to": "C21.a",
+   "to_rc": [
+    8,
+    39
+   ],
+   "span_holes": 5,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "VCEN",
+   "from": "C21.a",
+   "from_rc": [
+    8,
+    39
+   ],
+   "to": "R34.a",
+   "to_rc": [
+    12,
+    39
+   ],
+   "span_holes": 4,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "VCEN",
+   "from": "R34.a",
+   "from_rc": [
+    12,
+    39
+   ],
+   "to": "R33.b",
+   "to_rc": [
+    14,
+    37
+   ],
+   "span_holes": 2,
+   "colour": "yellow",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "VCEN_BUF",
+   "from": "U3.14",
+   "from_rc": [
+    6,
+    32
+   ],
+   "to": "U3.13",
+   "to_rc": [
+    6,
+    33
+   ],
+   "span_holes": 1,
+   "colour": "yellow",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "VCEN_BUF",
+   "from": "U3.13",
+   "from_rc": [
+    6,
+    33
+   ],
+   "to": "R27.b",
+   "to_rc": [
+    14,
+    29
+   ],
+   "span_holes": 8,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "VREFSAW",
+   "from": "U2.3",
+   "from_rc": [
+    3,
+    24
+   ],
+   "to": "R31.b",
+   "to_rc": [
+    10,
+    24
+   ],
+   "span_holes": 7,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "VREFSAW",
+   "from": "R31.b",
+   "from_rc": [
+    10,
+    24
+   ],
+   "to": "C20.a",
+   "to_rc": [
+    12,
+    27
+   ],
+   "span_holes": 3,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "VREFSAW",
+   "from": "C20.a",
+   "from_rc": [
+    12,
+    27
+   ],
+   "to": "R32.a",
+   "to_rc": [
+    8,
+    29
+   ],
+   "span_holes": 4,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "VREFTRI",
+   "from": "U2.12",
+   "from_rc": [
+    6,
+    24
+   ],
+   "to": "C22.a",
+   "to_rc": [
+    8,
+    32
+   ],
+   "span_holes": 8,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "VREFTRI",
+   "from": "C22.a",
+   "from_rc": [
+    8,
+    32
+   ],
+   "to": "R36.a",
+   "to_rc": [
+    12,
+    32
+   ],
+   "span_holes": 4,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "VREFTRI",
+   "from": "R36.a",
+   "from_rc": [
+    12,
+    32
+   ],
+   "to": "R35.b",
+   "to_rc": [
+    14,
+    30
+   ],
+   "span_holes": 2,
+   "colour": "yellow",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "VTHPWM",
+   "from": "U3.1",
+   "from_rc": [
+    3,
+    32
+   ],
+   "to": "U3.6",
+   "to_rc": [
+    3,
+    37
+   ],
+   "span_holes": 5,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "VTHPWM",
+   "from": "U3.6",
+   "from_rc": [
+    3,
+    37
+   ],
+   "to": "R19.a",
+   "to_rc": [
+    12,
+    33
+   ],
+   "span_holes": 9,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "VTHPWM",
+   "from": "R19.a",
+   "from_rc": [
+    12,
+    33
+   ],
+   "to": "R20.b",
+   "to_rc": [
+    14,
+    36
+   ],
+   "span_holes": 3,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "X",
+   "from": "U2.7",
+   "from_rc": [
+    3,
+    28
+   ],
+   "to": "D4.a",
+   "to_rc": [
+    8,
+    27
+   ],
+   "span_holes": 5,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "X",
+   "from": "D4.a",
+   "from_rc": [
+    8,
+    27
+   ],
+   "to": "D3.k",
+   "to_rc": [
+    10,
+    28
+   ],
+   "span_holes": 2,
+   "colour": "yellow",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "X",
+   "from": "D3.k",
+   "from_rc": [
+    10,
+    28
+   ],
+   "to": "C4.a",
+   "to_rc": [
+    12,
+    28
+   ],
+   "span_holes": 2,
+   "colour": "yellow",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "dc_saw",
+   "from": "U1.1",
+   "from_rc": [
+    3,
+    11
+   ],
+   "to": "U1.2",
+   "to_rc": [
+    3,
+    12
+   ],
+   "span_holes": 1,
+   "colour": "yellow",
+   "solder_bridge_ok": true
+  },
+  {
+   "net": "dc_saw",
+   "from": "U1.2",
+   "from_rc": [
+    3,
+    12
+   ],
+   "to": "R12.a",
+   "to_rc": [
+    13,
+    12
+   ],
+   "span_holes": 10,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "dc_saw",
+   "from": "R12.a",
+   "from_rc": [
+    13,
+    12
+   ],
+   "to": "TP_SAW",
+   "to_rc": [
+    15,
+    15
+   ],
+   "span_holes": 3,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "dc_saw",
+   "from": "TP_SAW",
+   "from_rc": [
+    15,
+    15
+   ],
+   "to": "R15.a",
+   "to_rc": [
+    8,
+    22
+   ],
+   "span_holes": 7,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "dc_saw",
+   "from": "R15.a",
+   "from_rc": [
+    8,
+    22
+   ],
+   "to": "U2.5",
+   "to_rc": [
+    3,
+    26
+   ],
+   "span_holes": 5,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "dc_saw",
+   "from": "U2.5",
+   "from_rc": [
+    3,
+    26
+   ],
+   "to": "U3.5",
+   "to_rc": [
+    3,
+    36
+   ],
+   "span_holes": 10,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "vc_sum",
+   "from": "U1.8",
+   "from_rc": [
+    6,
+    17
+   ],
+   "to": "R6.b",
+   "to_rc": [
+    14,
+    15
+   ],
+   "span_holes": 8,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  },
+  {
+   "net": "vc_sum",
+   "from": "R6.b",
+   "from_rc": [
+    14,
+    15
+   ],
+   "to": "RT1.t1",
+   "to_rc": [
+    13,
+    11
+   ],
+   "span_holes": 4,
+   "colour": "yellow",
+   "solder_bridge_ok": false
+  }
+ ],
+ "panel_wires": [
+  {
+   "from_panel": "P1 TUNE end A (CW)",
+   "net": "+12P",
+   "to_board": "TAP_12P_PANEL (15,14)"
+  },
+  {
+   "from_panel": "P1 TUNE end B (CCW)",
+   "net": "-12P",
+   "to_board": "TAP_N12P_PANEL (15,17)"
+  },
+  {
+   "from_panel": "P1 TUNE wiper",
+   "net": "TUNE_WIPER",
+   "to_board": "R2.b (4,21)"
+  },
+  {
+   "from_panel": "P2 FINE end A (CW)",
+   "net": "+12P",
+   "to_board": "TAP_12P_PANEL (15,14)"
+  },
+  {
+   "from_panel": "P2 FINE end B (CCW)",
+   "net": "-12P",
+   "to_board": "TAP_N12P_PANEL (15,17)"
+  },
+  {
+   "from_panel": "P2 FINE wiper",
+   "net": "FINE_WIPER",
+   "to_board": "R3.b (6,21)"
+  },
+  {
+   "from_panel": "P3 PWM +5 end",
+   "net": "+5",
+   "to_board": "TAP_5P_PANEL (15,34)"
+  },
+  {
+   "from_panel": "P3 PWM GND end",
+   "net": "GND",
+   "to_board": "P3_GNDEND (15,36)"
+  },
+  {
+   "from_panel": "P3 PWM wiper",
+   "net": "PWM_WIPER",
+   "to_board": "R18.a (8,33)"
+  },
+  {
+   "from_panel": "P4 FMATT wiper",
+   "net": "FMATT_WIPER",
+   "to_board": "R13.b (15,13)"
+  },
+  {
+   "from_panel": "P4 FMATT GND end",
+   "net": "GND",
+   "to_board": "P4_GNDEND (15,16)"
+  },
+  {
+   "from_panel": "J2 FM tip",
+   "net": "(to P4 lug on panel only)",
+   "to_board": "no board pad"
+  },
+  {
+   "from_panel": "SW1 throw A",
+   "net": "SW_A",
+   "to_board": "R4.b (10,21)"
+  },
+  {
+   "from_panel": "SW1 throw B",
+   "net": "SW_B",
+   "to_board": "R5.b (14,22)"
+  },
+  {
+   "from_panel": "SW1 common",
+   "net": "SUM",
+   "to_board": "SW_COMMON (15,19)"
+  },
+  {
+   "from_panel": "J1 V/OCT tip",
+   "net": "VOCT_IN",
+   "to_board": "R1.b (2,21)"
+  },
+  {
+   "from_panel": "J1 sleeve",
+   "net": "GND",
+   "to_board": "R10.b (2,16)"
+  },
+  {
+   "from_panel": "J2 sleeve",
+   "net": "GND",
+   "to_board": "P4_GNDEND (15,16)"
+  },
+  {
+   "from_panel": "J3 SYNC tip",
+   "net": "SYNC_TIP",
+   "to_board": "R14.a (8,16)"
+  },
+  {
+   "from_panel": "J3 sleeve",
+   "net": "GND",
+   "to_board": "C9.b (10,19)"
+  },
+  {
+   "from_panel": "J4 SAW tip",
+   "net": "SAW_OUT",
+   "to_board": "R17.b (14,24)"
+  },
+  {
+   "from_panel": "J4 sleeve",
+   "net": "GND",
+   "to_board": "C20.b (14,27)"
+  },
+  {
+   "from_panel": "J5 TRI tip",
+   "net": "TRI_OUT",
+   "to_board": "R30.b (10,34)"
+  },
+  {
+   "from_panel": "J5 sleeve",
+   "net": "GND",
+   "to_board": "R36.b (14,32)"
+  },
+  {
+   "from_panel": "J6 PULSE tip",
+   "net": "PULSE_OUT",
+   "to_board": "R24.b (14,41)"
+  },
+  {
+   "from_panel": "J6 sleeve",
+   "net": "GND",
+   "to_board": "TAP_GND_U3 (15,39)"
+  }
+ ]
+}
