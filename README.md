@@ -242,11 +242,11 @@ calibrate on the bench.
 | `perfboard/generate_perfboard.py` | Layout generator (stdlib only) |
 | `perfboard/wiring_diagram.svg` | Full schematic |
 | `perfboard/generate_schematic.py` | Schematic generator |
-| `perfboard/perfboard_top_A4_1-1.pdf` / `perfboard_underside_A4_1-1.pdf` | Print-ready A4 sheets at true 1:1 (print 100%, verify 50mm bar) |
-| `perfboard/perfboard_links_A4.pdf` | Underside links checklist, A4 (5 pp.) |
-| `perfboard/wiring_diagram_A4.pdf` / `wiring_diagram_A3.pdf` | Schematic, A4/A3 landscape fit-to-page |
+| `perfboard/perfboard_top_Letter_1-1.pdf` / `perfboard_underside_Letter_1-1.pdf` | Print-ready US Letter sheets at true 1:1 (print 100%, verify 50mm bar) |
+| `perfboard/perfboard_links_Letter.pdf` | Underside links checklist, US Letter |
+| `perfboard/wiring_diagram_Letter.pdf` | Schematic, US Letter landscape fit-to-page |
 | `perfboard/export_pdfs.py` | PDF exporter (rsvg-convert + PyMuPDF) |
-| `Euro_VCO_Build_Manual.pdf` | **Combined build-order manual (22 pp.)** — spec, BOM, panel, 1:1 perfboard pages, schematic, underside links, calibration |
+| `Euro_VCO_Build_Manual.pdf` | **Combined build-order manual (24 pp., US Letter)** — spec, BOM, panel, 1:1 perfboard pages, schematic, underside links, calibration |
 | `perfboard/export_combined_pdf.py` | Combined-manual builder |
 | `panel/generate_panel.py` | Parametric panel generator (source of truth for holes) |
 | `panel/holes.json` | Hole/label table emitted by the generator |

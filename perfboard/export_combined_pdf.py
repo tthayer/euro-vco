@@ -8,8 +8,8 @@ Order (build sequence):
   C Matched pair, tempco & safety (README §9 + §11)
   D Print the panel             (README §3+§5 + hole diagram from holes.json)
   E Power header - verify first (WIRING §2)
-  F Place components            (perfboard top, TRUE 1:1 A4 page)
-  G Schematic                   (wiring diagram, A4 landscape page)
+  F Place components            (perfboard top, TRUE 1:1 US Letter page)
+  G Schematic                   (wiring diagram, US Letter landscape page)
   H Underside wiring            (underside 1:1 page + links checklist)
   I Panel wiring & first power  (WIRING §7-8)
   J Calibration                 (README §8)
@@ -29,10 +29,10 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-A4 = (595.28, 841.89)
+LETTER = (612.0, 792.0)  # US Letter portrait, pt (8.5 x 11 in)
 MM = 72.0 / 25.4
 MARGIN = 42
-CW = A4[0] - 2 * MARGIN  # content width pt
+CW = LETTER[0] - 2 * MARGIN  # content width pt
 
 
 def wrap(fitz, text, font, size, width):
@@ -51,7 +51,7 @@ def wrap(fitz, text, font, size, width):
 
 
 class Renderer:
-    """Paginated A4-portrait text renderer over a fitz document."""
+    """Paginated US Letter portrait text renderer over a fitz document."""
 
     def __init__(self, fitz, doc):
         self.fitz = fitz
@@ -64,14 +64,14 @@ class Renderer:
         return self.doc.page_count - 1
 
     def new_page(self):
-        self.page = self.doc.new_page(width=A4[0], height=A4[1])
+        self.page = self.doc.new_page(width=LETTER[0], height=LETTER[1])
         self.y = MARGIN
 
     def _flow(self, lines, font, size, leading, indent=0, gap_after=0):
         if self.page is None:
             self.new_page()
         need = leading * len(lines)
-        if self.y + need > A4[1] - MARGIN:
+        if self.y + need > LETTER[1] - MARGIN:
             self.new_page()
         for line in lines:
             self.page.insert_text((MARGIN + indent, self.y + size), line,
@@ -160,12 +160,12 @@ def render_md(r, lines, skip_first_heading=False):
 def panel_diagram_page(doc, fitz):
     """Draw panel hole diagram (not to scale) from panel/holes.json."""
     data = json.load(open(os.path.join(ROOT, "panel", "holes.json")))
-    page = doc.new_page(width=A4[0], height=A4[1])
+    page = doc.new_page(width=LETTER[0], height=LETTER[1])
     Wmm, Hmm = data["panel"]["width_mm"], data["panel"]["height_mm"]
-    avail_w, avail_h = CW, A4[1] - 330
+    avail_w, avail_h = CW, LETTER[1] - 330
     s = min(avail_w / Wmm, avail_h / Hmm)  # pt per mm
     pw, ph = Wmm * s, Hmm * s
-    x0, y0 = (A4[0] - pw) / 2, 150
+    x0, y0 = (LETTER[0] - pw) / 2, 150
     page.insert_text((MARGIN, 52), "Panel D - hole diagram (not to scale)", fontsize=16, fontname="hebo")
     page.insert_text((MARGIN, 72), f"Panel {Wmm:.1f} x {Hmm:.1f} mm, {data['panel']['thickness_mm']:.1f} mm thick. "
                                    "x from left edge, y from top edge (mm).", fontsize=10.5, fontname="helv")
@@ -218,7 +218,7 @@ def main():
                        p for p in [os.environ.get("PYTHONPATH", ""), "/tmp/euro/pylibs"] if p)})
 
     doc = fitz.open()
-    cover = doc.new_page(width=A4[0], height=A4[1])
+    cover = doc.new_page(width=LETTER[0], height=LETTER[1])
     cover.insert_text((MARGIN, 90), "EURO VCO", fontsize=34, fontname="hebo")
     cover.insert_text((MARGIN, 122), "3U Eurorack analog VCO - discrete matched-pair core", fontsize=16, fontname="helv")
     cover.insert_text((MARGIN, 146), "BUILD MANUAL - everything in build order", fontsize=13, fontname="hebo")
@@ -229,7 +229,7 @@ def main():
     for line in [
         "Sections follow the physical build order A-K. Work top to bottom.",
         "Pages F and H are TRUE 1:1 - print those at 100% (check the 50 mm bar).",
-        "Section G (schematic) is fit-to-page vector; A3 prints larger.",
+        "Section G (schematic) is fit-to-page vector on US Letter landscape.",
         "Tick off underside links (section H checklist) as you solder them.",
         "Power off for ribbon-cable changes. Bench supply limit 100 mA/rail on first power.",
     ]:
@@ -279,22 +279,22 @@ def main():
     r.h1("F - Place components (perfboard top, true 1:1)")
     r.para("Print at 100% and check the 50 mm bar. Place every part by (col,row) on the 15x41 grid. "
            "JPWR pin 1 at (2,2) = -12V end. Q1/Q2 glued together, R6 tempco against them.")
-    doc.insert_pdf(fitz.open(os.path.join(HERE, "perfboard_top_A4_1-1.pdf")))
+    doc.insert_pdf(fitz.open(os.path.join(HERE, "perfboard_top_Letter_1-1.pdf")))
     # G schematic (landscape page inserted verbatim)
     r.new_page()
     starts["G"] = r.pageno
     r.h1("G - Schematic")
-    r.para("Fit-to-page vector (A3 sheet also supplied separately as wiring_diagram_A3.pdf). "
+    r.para("Fit-to-page vector on US Letter landscape (separately: perfboard/wiring_diagram_Letter.pdf). "
            "Matching net stubs are the same net; crossing without a dot = no connection.")
-    doc.insert_pdf(fitz.open(os.path.join(HERE, "wiring_diagram_A4.pdf")))
+    doc.insert_pdf(fitz.open(os.path.join(HERE, "wiring_diagram_Letter.pdf")))
     # H underside 1:1 + links
     r.new_page()
     starts["H"] = r.pageno
     r.h1("H - Underside wiring")
-    r.para("Underside 1:1 page first (mirrored X), then the links checklist (5 pp). "
+    r.para("Underside 1:1 page first (mirrored X), then the links checklist. "
            "Bridge OK = safe solder bridge; unmarked = insulated wire. Tick off as you go.")
-    doc.insert_pdf(fitz.open(os.path.join(HERE, "perfboard_underside_A4_1-1.pdf")))
-    doc.insert_pdf(fitz.open(os.path.join(HERE, "perfboard_links_A4.pdf")))
+    doc.insert_pdf(fitz.open(os.path.join(HERE, "perfboard_underside_Letter_1-1.pdf")))
+    doc.insert_pdf(fitz.open(os.path.join(HERE, "perfboard_links_Letter.pdf")))
     r.new_page()
     # I panel wiring + build order
     section("I", "I - Panel wiring, build order & first power-up")
@@ -321,7 +321,7 @@ def main():
     for key, label in labels:
         pg = starts[key] + 1  # 1-based human page number
         cover.insert_text((MARGIN, cy), f"{key}. {label}", fontsize=12, fontname="helv")
-        cover.insert_text((A4[0] - MARGIN, cy), f"p. {pg}", fontsize=12, fontname="hebo")
+        cover.insert_text((LETTER[0] - MARGIN, cy), f"p. {pg}", fontsize=12, fontname="hebo")
         cy += 21
 
     out = os.path.join(ROOT, "Euro_VCO_Build_Manual.pdf")

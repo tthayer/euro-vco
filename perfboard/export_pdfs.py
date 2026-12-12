@@ -2,15 +2,14 @@
 """Export print-ready PDFs from the perfboard/schematic SVGs.
 
 Outputs (in perfboard/):
-  perfboard_top_A4_1-1.pdf        A4 portrait, drawing at TRUE 1:1 scale
-  perfboard_underside_A4_1-1.pdf  A4 portrait, drawing at TRUE 1:1 scale
-  perfboard_links_A4.pdf          A4 portrait checklist (from perfboard_links.md)
-  wiring_diagram_A4.pdf           A4 landscape, fitted (not to scale)
-  wiring_diagram_A3.pdf           A3 landscape, fitted (larger text)
+  perfboard_top_Letter_1-1.pdf        US Letter portrait, drawing at TRUE 1:1 scale
+  perfboard_underside_Letter_1-1.pdf  US Letter portrait, drawing at TRUE 1:1 scale
+  perfboard_links_Letter.pdf          US Letter portrait checklist (from perfboard_links.md)
+  wiring_diagram_Letter.pdf           US Letter landscape, fitted (not to scale)
 
 1:1 pages carry crop marks + a 50 mm scale bar: print at 100% ("Actual
 size", no fit-to-page) and measure the bar. Schematic pages are
-fit-to-page vector - legible on A3, usable on A4.
+fit-to-page vector on US Letter landscape.
 
 Requirements: rsvg-convert (librsvg) on PATH, PyMuPDF (`pip install pymupdf`).
 Run: python3 perfboard/export_pdfs.py
@@ -25,9 +24,8 @@ import tempfile
 HERE = os.path.dirname(os.path.abspath(__file__))
 MM = 72.0 / 25.4  # points per mm
 
-A4 = (595.28, 841.89)
-A4_LAND = (841.89, 595.28)
-A3_LAND = (1190.55, 841.89)
+LETTER = (612.0, 792.0)        # US Letter portrait, pt (8.5 x 11 in)
+LETTER_LAND = (792.0, 612.0)
 
 
 def svg_to_pdf(svg, out):
@@ -42,13 +40,13 @@ def crop_marks(page, rect, inset=7, length=14):
 
 
 def perfboard_page(fitz, src_pdf, title, subtitle):
-    """Embed src PDF page at 1:1 (zoom=1 pt-for-pt) centred on A4 portrait."""
+    """Embed src PDF page at 1:1 (zoom=1 pt-for-pt) centred on US Letter portrait."""
     src = fitz.open(src_pdf)
     sp = src[0].rect
     doc = fitz.open()
-    page = doc.new_page(width=A4[0], height=A4[1])
-    x0 = (A4[0] - sp.width) / 2
-    y0 = 190
+    page = doc.new_page(width=LETTER[0], height=LETTER[1])
+    x0 = (LETTER[0] - sp.width) / 2
+    y0 = 150
     rect = fitz.Rect(x0, y0, x0 + sp.width, y0 + sp.height)
     page.show_pdf_page(rect, src, 0)
     crop_marks(page, rect)
@@ -62,7 +60,7 @@ def perfboard_page(fitz, src_pdf, title, subtitle):
     for dx in (0, 25 * MM, 50 * MM):
         page.draw_line((x0 + dx, by - 4), (x0 + dx, by + 4), color=(0, 0, 0), width=1.2)
     page.insert_text((x0, by + 18), "0        25        50 mm - must measure exactly 50.0 mm", fontsize=10, fontname="helv")
-    page.insert_text((36, A4[1] - 30), "Euro VCO perfboard - 15x41 holes, 2.54 mm pitch. Underside view is mirrored in X.",
+    page.insert_text((36, LETTER[1] - 30), "Euro VCO perfboard - 15x41 holes, 2.54 mm pitch. Underside view is mirrored in X.",
                      fontsize=10, fontname="helv", color=(0.3, 0.3, 0.3))
     assert abs(rect.width - sp.width) < 0.6 and abs(rect.height - sp.height) < 0.6
     return doc, sp
@@ -99,8 +97,8 @@ def links_pdf(fitz, md_path, out):
         else:
             blocks.append(("p", ln))
     doc = fitz.open()
-    x0, ytop, x1, ybot = 42, 42, A4[0] - 42, A4[1] - 42
-    page = doc.new_page(width=A4[0], height=A4[1])
+    x0, ytop, x1, ybot = 42, 42, LETTER[0] - 42, LETTER[1] - 42
+    page = doc.new_page(width=LETTER[0], height=LETTER[1])
     y = ytop
 
     def wrap(text, font, size, width):
@@ -130,7 +128,7 @@ def links_pdf(fitz, md_path, out):
         ls = wrap(text, font, size, (x1 - x0) - indent)
         need = leading * len(ls) + (6 if kind in ("h1", "h2") else 0)
         if y + need > ybot:
-            page = doc.new_page(width=A4[0], height=A4[1])
+            page = doc.new_page(width=LETTER[0], height=LETTER[1])
             y = ytop
         y += 6 if kind == "h2" else 0
         for line in ls:
@@ -162,9 +160,9 @@ def main():
     tmp = tempfile.mkdtemp(prefix="euro-vco-pdf-")
     jobs = []
     for name, svg, title, sub in [
-        ("perfboard_top_A4_1-1.pdf", "perfboard_top.svg", "Euro VCO - perfboard TOP (component side)",
+        ("perfboard_top_Letter_1-1.pdf", "perfboard_top.svg", "Euro VCO - perfboard TOP (component side)",
          "15x41 holes, 2.54mm pitch. JPWR pin1 at (2,2). Sockets U1/U2/U3 cols 3/6."),
-        ("perfboard_underside_A4_1-1.pdf", "perfboard_underside.svg", "Euro VCO - perfboard UNDERSIDE (mirrored X)",
+        ("perfboard_underside_Letter_1-1.pdf", "perfboard_underside.svg", "Euro VCO - perfboard UNDERSIDE (mirrored X)",
          "Underside wire links. Solid = wire, dashed = solder bridge OK. Pad IDs in perfboard_links.md."),
     ]:
         src = os.path.join(tmp, name.replace(".pdf", "_src.pdf"))
@@ -175,20 +173,19 @@ def main():
         doc.save(out)
         jobs.append((name, f"1:1, drawing {sp.width / MM:.1f} x {sp.height / MM:.1f} mm"))
 
-    for name, size, label in [("wiring_diagram_A4.pdf", A4_LAND, "A4 landscape"),
-                              ("wiring_diagram_A3.pdf", A3_LAND, "A3 landscape")]:
+    for name, size, label in [("wiring_diagram_Letter.pdf", LETTER_LAND, "US Letter landscape")]:
         src = os.path.join(tmp, "schem_src.pdf")
         if not os.path.exists(src):
             svg_to_pdf(os.path.join(HERE, "wiring_diagram.svg"), src)
         footer = (f"Euro VCO wiring diagram ({label}, fit-to-page vector, not to scale). "
-                  "Matching net stubs are the same net; crossing without a dot = no connection. Print A3 for larger text.")
+                  "Matching net stubs are the same net; crossing without a dot = no connection.")
         doc = schematic_page(fitz, src, size, footer)
         doc.set_metadata({"title": "Euro VCO - wiring diagram", "subject": label})
         doc.save(os.path.join(HERE, name))
         jobs.append((name, label + ", fitted"))
 
-    n = links_pdf(fitz, os.path.join(HERE, "perfboard_links.md"), os.path.join(HERE, "perfboard_links_A4.pdf"))
-    jobs.append(("perfboard_links_A4.pdf", f"A4 portrait, {n} page(s)"))
+    n = links_pdf(fitz, os.path.join(HERE, "perfboard_links.md"), os.path.join(HERE, "perfboard_links_Letter.pdf"))
+    jobs.append(("perfboard_links_Letter.pdf", f"US Letter portrait, {n} page(s)"))
 
     for name, desc in jobs:
         print(f"wrote perfboard/{name}  ({desc})")
